@@ -47,10 +47,10 @@ Rmsk's source code is contained in a directory which is structured as follows:
        |    +---enigma          Mallard help files for enigma simulator
        |    +---rotorvis        Mallard help files for rotorvis
        +---doxygen              Directory for documentation extracted by Doxygen
-       |    +---html            Source code documentation in HTML format as extracted 
-                                by Doxygen           
-       +---dist                 Directory which contains a usable binary distribution 
-            |                   of enigma and rotorvis
+       |    +---html            Source code documentation in HTML format as  
+                                extracted by Doxygen           
+       +---dist                 Directory which contains a usable binary  
+            |                   distribution of enigma and rotorvis
             +---doc             Documentation intended for distribution 
                  +---enigma     Mallard help files for enigma simulator
                  +---rotorvis   Mallard help files for rotorvis       
@@ -71,8 +71,9 @@ There is currently no analog for 'make install' and it may not be needed as roto
 
 The build information is contained in the file called SConstruct. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there is only one feature that can be configured and that is where the simulators look for their help files. In SConstruct you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
 
-    # Uncomment and modify the following statement if you want to put the help files at a fixed path. 
-    # Default behaviour is to use the same directory in which the program binary resides.
+    # Uncomment and modify the following statement if you want to 
+    # put the help files at a fixed path. Default behaviour is to 
+    # use the same directory in which the program binary resides.
     #rmsk_defines['RMSK_DOC_PATH'] = quote_path('/usr/share/doc/rmsk2')
 
 If you uncomment and modify the line
