@@ -23,7 +23,7 @@ Additionally a test program (called rmsk) is provided that performs unit tests t
 
 For your own experiments a small tool called randperm has been implemented which prints a set of (pseudo)random permutations of different types (permutations, involutions, fixed point free permutations) of the standard latin alphabet ABCDEFGHIJKLMNOPQRSTUVWXYZ.
 
-On top of that help files in mallard format (http://projectmallard.org/) are included with the simulators that desribe how to operate them.
+On top of that help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them.
 
 This software was written between 2008 and 2015 between by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0).
 
