@@ -119,4 +119,6 @@ In the source documentation that can be exctracted by doxygen (http://www.stack.
 
 # Stuff that remains to be done
 
-Currently the simulators only provide a user interface in English therefore some future version has to be properly internationalized. 
+Currently the simulators only provide a user interface in English therefore some future version has to be properly internationalized.
+
+The graphics also is very basic and could use some improvement. 
