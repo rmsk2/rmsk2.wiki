@@ -19,7 +19,7 @@ Additionally simulators for these rotor machines are implemented by the applicat
 - Schlüsselgerät 39 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/sg39.png))
 - KL7 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/kl7.png))
 
-Additionally a test program (called rmsk) is provided that performs unit tests to verify the accuracy of the provided simulators.
+On top of that a test program (called rmsk) is provided that performs unit tests to verify the accuracy of the provided simulators.
 
 For your own experiments a small tool called randperm has been implemented which prints a set of (pseudo)random permutations of different types (permutations, involutions, fixed point free permutations) of the standard latin alphabet ABCDEFGHIJKLMNOPQRSTUVWXYZ.
 
