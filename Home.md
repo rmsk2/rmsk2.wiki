@@ -3,7 +3,7 @@
 This software aims to provide a framework to implement rotor machine simulators for the Linux operating system. Cryptographically accurate sample simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program enigma:
 
 - Enigma M4 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_sim.png))
-- Enigma M4 with Schreibmax printer
+- Enigma M4 with Schreibmax printer ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_schreibmax.png))
 - Enigma M3
 - Wehrmacht or Services Enigma
 - Enigma KD
