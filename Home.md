@@ -11,7 +11,7 @@ This software aims to provide a C++ framework for implementing graphical rotor m
 - Railway Enigma
 - Tirpitz Enigma
 
-And simulators for these machines are implemented by the application rotorvis:
+Additionally simulators for these rotor machines are implemented by the application rotorvis:
 
 - SIGABA (CSP889 and CSP2900 variants) ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/sigaba.png))
 - Nema ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/nema.png))
