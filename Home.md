@@ -61,7 +61,7 @@ Rmsk uses scons (http://www.scons.org/) as its build tool. After installing the 
 
     scons
 
-in order to build the programs enigma, rotorvis, rmsk and randperm. This is equivalent to executing 'make all' if I would have used GNU make as a build tool. The analog of 'make clean' is
+in order to build the programs enigma, rotorvis, rmsk and randperm. This is equivalent to executing 'make all' if GNU make would have been used as a build tool. The analog of 'make clean' is
 
     scons -c
 
