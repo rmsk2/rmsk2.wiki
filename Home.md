@@ -43,7 +43,8 @@ On a Debian, Raspbian or Ubuntu systems you have to install the following packag
 Rmsk's source code is contained in a directory which is structured as follows:
 
     ---./                       Source code 
-       +---doc                  Directory where documentation is created and maintained
+       +---doc                  Directory where documentation is created and 
+       |    |                   maintained
        |    +---enigma          Mallard help files for enigma simulator
        |    +---rotorvis        Mallard help files for rotorvis
        +---doxygen              Directory for documentation extracted by Doxygen
