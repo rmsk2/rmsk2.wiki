@@ -13,7 +13,7 @@ This software aims to provide a framework to implement rotor machine simulators 
 
 And simulators for these machines are implemented by the application rotorvis:
 
-- SIGABA (CSP889 and CSP2900 variants)
+- SIGABA (CSP889 and CSP2900 variants) ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/sigaba.png))
 - Nema
 - Typex
 - Schlüsselgerät 39
