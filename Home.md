@@ -5,7 +5,7 @@ This software aims to provide a framework to implement rotor machine simulators 
 - Enigma M4 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_sim.png))
 - Enigma M4 with Schreibmax printer ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_schreibmax.png))
 - Enigma M3
-- Wehrmacht or Services Enigma
+- Wehrmacht or Services Enigma ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/enigma_services.png))
 - Enigma KD
 - Abwehr Enigma
 - Railway Enigma
