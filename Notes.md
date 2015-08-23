@@ -1,0 +1,3 @@
+# Ideas and notes
+
+* In dual_printer the set_elem_pos() and get_elem_pos() methods should be reimplemented
