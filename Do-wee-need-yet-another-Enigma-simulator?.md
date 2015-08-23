@@ -4,4 +4,4 @@ Well, if you ask me then the answer is yes! Here are the features that in my opi
 2. rmsk2 comes with full source code which at last theoretically allows others to continue my work if I should lose interest in it.
 3. rmsk2 not only implements simulators for several rotor machines, it also aims to provide building blocks to easily implement further simulators for other rotor machines hence the name "rotor machine simulation kit".
 4. It provides additional simulators for machines which are rarely simulated. I am only aware for one other simualator for the Nema, the Typex, the Pligboard Enigmas with Uhr, the Railwy Enigma and the Tirpitz Enigma.
-5 It provides simulators for machines, for which (at least to my knowledge) no other simulators exist, namely the KD Enigma and the Schlüsselgerät 39.
+5. It provides simulators for machines, for which (at least to my knowledge) no other simulators exist, namely the KD Enigma and the Schlüsselgerät 39.
