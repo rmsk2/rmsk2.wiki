@@ -6,6 +6,7 @@ This software aims to provide a C++ framework for implementing graphical rotor m
 - Enigma M4 with Schreibmax printer ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_schreibmax.png))
 - Enigma M3
 - Wehrmacht or Services Enigma ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/enigma_services.png))
+- Enigma Uhr can be used with all machines that were "Uhr capable"
 - Enigma KD
 - Abwehr Enigma
 - Railway Enigma
