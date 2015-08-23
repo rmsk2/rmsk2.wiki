@@ -25,7 +25,9 @@ For your own experiments a small tool called randperm has been implemented which
 
 Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them.
 
-This software was written between 2008 and 2015 between by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0).
+This software was written between 2008 and 2015 between by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
+
+Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my motivation for developing this project.
 
 #Dependencies
 
