@@ -4,4 +4,5 @@
 * Implement the Lückenfüllerwalze in grpahical Enigma simulator
 * Implement a generic command line simulator for all machines
 * Implement key list generators
+* Imeplement a configurator child for the Enigma variants
 
