@@ -1,4 +1,4 @@
-Here are the features that in my opinion distinguish rmsk2 and the simulators it implements from most of the gazillions of other simulators.
+Here are the features that in my opinion distinguish rmsk2 and the simulators it implements from most of the the other simulators and in combination make rmsk2 unique.
 
 1. Graphical simulators for Enigma and other rotor machines are mostly developed for Windows. rmsk2 targets Linux.
 2. rmsk2 comes with full source code which at least theoretically allows others to continue my work if I should lose interest in it.
