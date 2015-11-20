@@ -130,7 +130,7 @@ Whe also have the application subsystem that implements all the functionality th
 
 Finally there is the TLV subsystem which provides a simple remote procedure call facility which is used to implement a python3 interface for part of the functionality contained in the crypto subsystem.
 
-In the source documentation that can be exctracted by doxygen (http://www.stack.nl/~dimitri/doxygen/) classes belonging to the GUI and application subsystems are marked accordingly "... a GUI/application class ...". Classes that are not specially marked belong to the crypto subsystem.
+In the source documentation that can be exctracted by doxygen (http://www.stack.nl/~dimitri/doxygen/) classes belonging to the GUI, TLV and application subsystems are marked accordingly "... a GUI/TLV/application class ...". Classes that are not specially marked belong to the crypto subsystem.
 
 # Stuff that remains to be done
 
