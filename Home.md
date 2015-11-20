@@ -26,6 +26,8 @@ For your own experiments a small tool called randperm has been implemented which
 
 For longer messages or for experiments that require a level of automation or scriptability a generic command line simulator (called rotorsim) for all machines implemented by rotorvis and enigma is part of the package.
 
+A python3 interface to the C++ implementation of all the rotor machines is also provided.
+
 Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them.
 
 This software was written between 2008 and 2015 between by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
