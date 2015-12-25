@@ -79,7 +79,9 @@ in order to build the programs enigma, rotorvis, rmsk and randperm. This is equi
 
 There is currently no analog for 'make install' and it may not be needed as rotorvis and enigma can be run from the build directories.
 
-The build information is contained in the file called SConstruct. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there is only one feature that can be configured and that is where the simulators look for their help files. In SConstruct you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
+The build information is contained in the file called SConstruct. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there are two features that can be configured.
+
+The first is where the simulators look for their help files. In SConstruct you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
 
     # Uncomment and modify the following statement if you want to 
     # put the help files at a fixed path. Default behaviour is to 
@@ -90,7 +92,14 @@ If you uncomment and modify the line
 
     rmsk_defines['RMSK_DOC_PATH'] = quote_path('/usr/share/doc/rmsk2') 
 
-then you can specify a fixed path which is used by the simulators to determine the loacation of the help files. This is intended if you prefer to install enigma and rotorvis globally for all users as is the standard in the UNIX-world. The default behaviour is to look for a doc/enigma or doc/rotorvis directory in the same directory where the program binary resides. This allows to use the simulators in a fashion that has come to be known as a 'portable application' that requires no installation whatsoever.
+then you can specify a fixed path which is used by the simulators to determine the location of the help files. This is intended if you prefer to install enigma and rotorvis globally for all users as is the standard in the UNIX-world. The default behaviour is to look for a doc/enigma or doc/rotorvis directory in the same directory where the program binary resides. This allows to use the simulators in a fashion that has come to be known as a 'portable application' that requires no installation whatsoever.
+
+The second feature deals with the simulated properties of the Schlüsselgerät 39 (SG39) machine. Pictures of the SG39 show that its keyboard has a space key but its remains unknown whether this was used during normal operations or only in combination with a teleprinter. The default is to assume that the space key could be used during encryptions and that the letter Q was used to implement this feature.
+
+    # Build SG39 with an asymmetric keyboard/printing device using 'Q' as space
+    rmsk_defines['SG39_ASYMMETRIC'] = 'asym'
+
+Comment out the previous line in SConstruct in order to not simulate a functional space key when building the SG39 simulator.
 
 ## Extracting documentation from source code
 
