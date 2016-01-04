@@ -135,7 +135,7 @@ The source of rmsk is organized in three subsystems: crypto, GUI, application an
 
 On top of that sits the GUI subsystem. This system implements the visualization of the rotor machines. I.e. it deals mostly with drawing all the elements like the keyboard, the lamp board, the rotor windows and so on.
 
-Whe also have the application subsystem that implements all the functionality that is needed to embed the GUI simulator in a full fledged gtkmm (http://www.gtkmm.org) application. It provides the user interface that allows the user to configure the underlying rotor machines, saving and restoring the state of the simlator and so on.
+We also have the application subsystem that implements all the functionality that is needed to embed the GUI simulator in a full fledged gtkmm (http://www.gtkmm.org) application. It provides the user interface that allows the user to configure the underlying rotor machines, saving and restoring the state of the simlator and so on.
 
 Finally there is the TLV subsystem which provides a simple remote procedure call facility which is used to implement a python3 interface for part of the functionality contained in the crypto subsystem.
 
