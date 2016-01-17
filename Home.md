@@ -54,8 +54,7 @@ Rmsk's source code is contained in a directory which is structured as follows:
        +---doc                  Directory where documentation is created and 
        |    |                   maintained
        |    +---enigma          Mallard help files for enigma simulator
-       |    +---rotorvis        Mallard help files for rotorvis
-       +---reference            Reference machine states
+       |    +---rotorvis        Mallard help files for rotorvis       
        +---doxygen              Directory for documentation extracted by Doxygen
        |    +---html            Source code documentation in HTML format as  
        |                        extracted by Doxygen           
