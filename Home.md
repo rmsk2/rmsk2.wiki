@@ -93,12 +93,12 @@ If you uncomment and modify the line
 
 then you can specify a fixed path which is used by the simulators to determine the location of the help files. This is intended if you prefer to install enigma and rotorvis globally for all users as is the standard in the UNIX-world. The default behaviour is to look for a doc/enigma or doc/rotorvis directory in the same directory where the program binary resides. This allows to use the simulators in a fashion that has come to be known as a 'portable application' that requires no installation whatsoever.
 
-The second feature deals with the simulated properties of the Schlüsselgerät 39 (SG39) machine. Pictures of the SG39 show that its keyboard has a space key but its remains unknown whether this was used during normal operations or only in combination with a teleprinter. The default is to assume that the space key could be used during encryptions and that the letter Q was used to implement this feature.
+The second feature deals with the simulated properties of the Schlüsselgerät 39 (SG39) machine. Pictures of the SG39 show that its keyboard has a space key but its remains unknown whether this was used during normal operations or only in combination with a teleprinter.
 
     # Build SG39 with an asymmetric keyboard/printing device using 'Q' as space
-    rmsk_defines['SG39_ASYMMETRIC'] = 'asym'
+    #rmsk_defines['SG39_ASYMMETRIC'] = 'asym'
 
-Comment out the previous line in SConstruct in order to not simulate a functional space key when building the SG39 simulator.
+Comment out the previous line in SConstruct in order to simulate a functional space key when building the SG39 simulator. In this case it is assumed that the letter Q was used as a stand in for the blank character when encrypting a message.
 
 ## Extracting documentation from source code
 
