@@ -98,7 +98,17 @@ The second feature deals with the simulated properties of the Schlüsselgerät 3
     # Build SG39 with an asymmetric keyboard/printing device using 'Q' as space
     #rmsk_defines['SG39_ASYMMETRIC'] = 'asym'
 
-Comment out the previous line in SConstruct in order to simulate a functional space key when building the SG39 simulator. In this case it is assumed that the letter Q was used as a stand in for the blank character when encrypting a message.
+Comment out the previous line in SConstruct in order to simulate a functional space key when building the SG39 simulator. In this case it is assumed that the letter Q was used as a stand in for the blank character when encrypting a message. Additional build configuration variables:
+
+    # Include Enigma variants in rotorvis
+    #rmsk_defines['INCLUDE_ENIGMA'] = 'enigma'
+
+Uncomment the previous line in order to include three Enigma variants (M3, M4 and Services) in rotorvis.
+
+    # Build Typex with a dual printer
+    #rmsk_defines['TYPEX_DUAL_PRINTER'] = 'typexdual'
+
+If uncommented the graphical Typex simulator is built with a dual printer.
 
 ## Extracting documentation from source code
 
