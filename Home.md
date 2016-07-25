@@ -108,7 +108,7 @@ Uncomment the previous line in order to include three Enigma variants (M3, M4 an
     # Build Typex with a dual printer
     #rmsk_defines['TYPEX_DUAL_PRINTER'] = 'typexdual'
 
-If uncommented the graphical Typex simulator is built with a dual printer.
+Uncomment the previous line to build the graphical Typex simulator with a dual printer.
 
 ## Extracting documentation from source code
 
