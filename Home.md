@@ -140,7 +140,7 @@ to initiate that step manually. Executing scons -c also clears the dist director
 
 # The big picture
 
-The source of rmsk is organized in three subsystems: crypto, GUI, application and TLV. The crypto subsystem contains the "naked" simulators and cryptographic primitives that are needed to implement them. Here all of the cryptography is happening.
+The source of rmsk is organized in four subsystems: crypto, GUI, application and TLV. The crypto subsystem contains the "naked" simulators and cryptographic primitives that are needed to implement them. Here all of the cryptography is happening.
 
 On top of that sits the GUI subsystem. This system implements the visualization of the rotor machines. I.e. it deals mostly with drawing all the elements like the keyboard, the lamp board, the rotor windows and so on.
 
