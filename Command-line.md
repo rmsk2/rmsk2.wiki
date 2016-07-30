@@ -69,6 +69,21 @@ Typex | A string of five characters from the range a-z specifying the positions 
 SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-u, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
 KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
 
+The numerical rotor positions of a KL7 can be translated to the alphanumerical notation as follows
+
+Numeric | Alphanumeric
+--- | ---
+1 | b+
+2 | e+
+3 | g+
+4 | j+
+5 | m+
+6 | o+
+7 | r+
+8 | t+
+9 | w+
+0 | z+
+
 ### M4 Enigma
 ```
   --rotors arg                      Enigma rotors
