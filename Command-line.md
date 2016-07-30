@@ -77,7 +77,9 @@ The command line simulator uses the same code to parse command line parameters a
 ```
 In contrast to the M4 the Services and the M3 Enigma were able to use the Enigma Uhr and the Umkehrwalze D which has the consequence that the allowed command line parameters differ slightly. In both machines the `--rotors` parameter has to be a string of 4 digits where the last three have to be from the range 1-5 (Services) or 1-8 (M3) and no digit may appear twice. The first digit can be either 1 (UKW B), 2 (UKW C) or 3 (UKW D). The `--rings` parameter is a three letter string form the range a-z.
 
-The allowed value for the parameter `--plugs` is influenced by the value of the parameter `--usesuhr`. If the value of that parameter is `true` then the `--plugs` parameter has to contain the Uhr dial position as a one or two digit number from the range 0-39 followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If `--usesuhr` is `false` then the `--plugs` parameter has the format described in the M4 section. 
+The allowed value for the parameter `--plugs` is influenced by the value of the parameter `--usesuhr`. If the value of that parameter is `true` then the `--plugs` parameter has to contain the Uhr dial position as a one or two digit number from the range 0-39 followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If `--usesuhr` is `false` then the `--plugs` parameter has the format described in the M4 section.
+
+The parameter `--ukwdperm` specifies the wiring of the UKW D and has to be given a value even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
 
 # rotorsim
 
