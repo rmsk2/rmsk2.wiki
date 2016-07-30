@@ -130,6 +130,24 @@ If your previous build did not contain debug information you also should clear a
 
 before rebuilding the project. The same is true when you switch from a debug build to a release build.
 
+## Running unit tests
+
+The python3 program pytester.py can be used to run unit tests. There are tests for several parts of the project which can be run individually but pytester.py can also be used to run all defined unit tests in one go. Calling pytester.py without any parameters outputs the following information:
+
+```
+usage: ./unittest all | test1 test2 ...
+
+Known tests:
+============
+rmsk
+TLV
+rotorsim
+CLI
+random
+```
+
+Simply use `python3 pytester.py all` to run all unit tests or use any subset of `rmsk, TLV, rotorsim, CLI or random` to run the tests for the specified subprojects.
+
 ## Distributable files
 
 While building the project scons automatically copies the specified output files into the dist subdirectory from where they can be tar'ed and gzip'ed in order to create a binary distributable. Use
