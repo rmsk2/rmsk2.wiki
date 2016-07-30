@@ -175,7 +175,7 @@ Examples:
 ```
 
 ## State progression
-After performing an en- or decryption rotorsim can save the machine state reached at that point either in a file (use `-o`) or piping it to stdout (use `--state-progression`). When `--state-progression` is used the output data written to stdout is followed by the Byte `0xFF` which in turn is followed by the state information. This feature is intended to make it easy to integrate rotorsim with scripting languages other than Python3 without having to rely on file IO.
+After performing an en- or decryption rotorsim can save the machine state reached at that point either in a file (use `-s`) or piping it to stdout (use `--state-progression`). When `--state-progression` is used the output data written to stdout is followed by the Byte `0xFF` which in turn is followed by the state information. This feature is intended to make it easy to integrate rotorsim with scripting languages other than Python3 without having to rely on file IO.
 
 ## Query and manipulate machine state
 
@@ -197,6 +197,6 @@ The first part in each line hints to the purpose of the information the second (
 The last line contains a string specifying the rotor position reached. There is a quirk with respect to the KL7. When using `getconfig` each returned character can be either from the range a-z or the range 0-9. The reason for this is that KL7 rotors have 36 contacts and can therefore be at any of 36 positions.
 
 ### Modifying SIGABA and KL7 states
-The SIGABA has built in support for setting up the machine in such a way that en- decryptions start at a pseudorandom cipher rotor position. rotorsim allows to perform this kind of setup using the command `sigabasetup`. The parameter `-r` specifies the number (1-5) of the control rotor to step. `-n` specifies how many times it is to be stepped. Use `-o` oder `--state-progression` to save the new state.
+The SIGABA has built in support for setting up the machine in such a way that en- decryptions start at a pseudorandom cipher rotor position. rotorsim allows to perform this kind of setup using the command `sigabasetup`. The parameter `-r` specifies the number (1-5) of the control rotor to step. `-n` specifies how many times it is to be stepped. Use `-s` oder `--state-progression` to save the new state.
 
-When using rotorsim to interoperate with other KL7 simulators it may be necessary to call the `step` command on a given state before performing en- or decryptions. See the corresponding section "Differences to the real machine and to other simulators" in the rotorvis help file for the KL7. The newly reached state has to be saved with the `-o` or `--state-progression` parameters.
+When using rotorsim to interoperate with other KL7 simulators it may be necessary to call the `step` command on a given state before performing en- or decryptions. See the corresponding section "Differences to the real machine and to other simulators" in the rotorvis help file for the KL7. The newly reached state has to be saved with the `-s` or `--state-progression` parameters.
