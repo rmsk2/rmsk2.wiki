@@ -45,7 +45,7 @@ When a valid machine type is specified as the first parameter and `-h` or `--hel
 
 # rotorsim
 ## Getting help
-Below the help message is shown that is generated when rotorstate is called with `-h` or `--help`
+Below the help message is shown that is generated when rotorsim is called with `-h` or `--help`
 ```
 Allowed options:
   -h [ --help ]                     Produce help message
