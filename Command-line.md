@@ -173,3 +173,23 @@ Examples:
     rotorsim sigabasetup -f machine_config.ini -r 1 -n 4
 
 ```
+
+## State progression
+After performing an en- or decryption rotorsim can save the machine state reached at that point either in a file (use `-o`) or piping it to stdout (use `--state-progression`). When `--state-progression` is used the output data written to stdout is followed by the Byte `0xFF` which in turn is followed by the state information. This feature is intended to make it easy to integrate rotorsim with scripting languages other than Python3 without having to rely on file IO.
+
+## Query and manipulate machine state
+
+### Getting state information
+The commands `getconfig` and `getpos` can be used to display information about a machine state. `getpos` returns the rotor position in a format appropriate for the corresponding machine type. `getconfig` returns state information in a format that can be used to construct a command line for rotorstate. This is best explained with an example. The output of `getconfig` on a state file for a Services Enigma which makes use of the Uhr could be as follows:
+
+```
+Machine: Services
+Enigma rotors (rotors): 1143
+Enigma ring settings (rings): pzh
+Enigma Steckerbrett (plugs): 27:adcnetflgijvkzpuqywx
+Uses Uhr (usesuhr): true
+UKW D permutation (ukwdperm): azbpcxdqetfogshvirknlmuw
+Rotor positions: rtz
+```
+
+The first part in each line hints to the purpose of the information the second (in round brackets) names the command line parameter to use in rotorstate and after the colon the value of that parameter follows.
