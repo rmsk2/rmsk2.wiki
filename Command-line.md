@@ -195,3 +195,8 @@ Rotor positions: rtz
 The first part in each line hints to the purpose of the information the second (in round brackets) names the command line parameter to use in rotorstate and after the colon the value of that parameter follows.
 
 The last line contains a string specifying the rotor position reached. There is a quirk with respect to the KL7. When using `getconfig` each returned character can be either from the range a-z or the range 0-9. The reason for this is that KL7 rotors have 36 contacts and can therefore be at any of 36 positions.
+
+### Modifying SIGABA and KL7 states
+The SIGABA has built in support for setting up the machine in such a way that en- decryptions start at a pseudorandom cipher rotor position. rotorsim allows to perform this kind of setup using the command `sigabasetup`. The parameter `-r` specifies the number (1-5) of the control rotor to step. `-n` specifies how many times it is to be stepped. Use `-o` oder `--state-progression` to save the new state.
+
+When using rotorsim to interoperate with other KL7 simulators it may be possible to call the `step` command on a given state before performing en- or decryptions. See the corresponding section "Differences to the real machine and to other simulators" in the rotorvis help file for the KL7. The newly reached state has to be saved with the `-o` or `--state-progression` parameters.
