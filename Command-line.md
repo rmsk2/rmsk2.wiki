@@ -53,6 +53,12 @@ rotorsim not only is able to read state information from stdin but also input da
 
 In order to facilitate this mode of operation rotorstate can also pipe input information either contained in a file (use `-i`) or from its own stdin (use `--pipe`) to stdout in such a way that rotorsim can make use of it as input data for an en- or decryption.
 
+## Configuration information
+This section details the format used to describe rotor machine state information in rotorsim. 
+
+### All non Enigma machines as implemented by rotorvis
+The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis.
+
 # rotorsim
 
 ## Getting help
