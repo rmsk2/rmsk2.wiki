@@ -79,7 +79,37 @@ In contrast to the M4 the Services and the M3 Enigma were able to use the Enigma
 
 The allowed value for the parameter `--plugs` is influenced by the value of the parameter `--usesuhr`. If the value of that parameter is `true` then the `--plugs` parameter has to contain the Uhr dial position as a one or two digit number from the range 0-39 followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If `--usesuhr` is `false` then the `--plugs` parameter has the format described in the M4 section.
 
-The parameter `--ukwdperm` specifies the wiring of the UKW D and has to be given a value even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
+The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
+
+### Abwehr Enigma
+```
+  --rotors arg                      Enigma rotors
+  --rings arg                       Enigma ring settings
+```
+`--rotors` is a string consisting of 3 digits from the range 1-3 where each digit must appear exactly once. `--rings` has to be a string of 4 characters between a-z.
+
+### Tirpitz Enigma
+```
+  --rotors arg                      Enigma rotors
+  --rings arg                       Enigma ring settings
+```
+`--rotors` is a string consisting of 3 digits from the range 1-8 where each digit may appear at most once. `--rings` has to be a string of 4 characters between a-z.
+
+### Railway Enigma
+```
+  --rotors arg                      Enigma rotors
+  --rings arg                       Enigma ring settings
+```
+`--rotors` is a string consisting of 3 digits from the range 1-3 where each digit must appear exactly once. `--rings` has to be a string of 4 characters between a-z.
+
+### KD Enigma
+```  
+  --rotors arg                      Enigma rotors
+  --rings arg                       Enigma ring settings
+  --ukwdperm arg                    UKW D permutation
+```
+`--rotors` is a string consisting of 3 digits from the range 1-6 where each digit must appear exactly once. `--rings` has to be a string of 3 characters between a-z. The value of `--ukwdperm` has the same format as described in the section for the M3 and Services Enigma.
+
 
 # rotorsim
 
