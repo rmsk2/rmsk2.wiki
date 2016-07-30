@@ -59,6 +59,16 @@ This section details the format used to describe rotor machine state information
 ### All non Enigma machines as implemented by rotorvis
 The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis. The value of flags in the configuration dialog has to be specified by using true or false as the value of the command line parameter.
 
+The optional rotor position that can be specified through the `-p` parameter has to be formatted as follows:
+
+Machine | Format
+--- | ---
+SIGABA | A string of 15 characters. The first five are digits and specify the positions of the index rotors. The following 10 have to be from the range a-z and specify the positions of the control (5-9) and the cipher rotors (10-15). Example `09000kooonljqmj`.
+Nema | A string of 10 characters from the range a-z specifying the positions of the contact an drive wheels. Example `mqqpzqsoev`.
+Typex | A string of five characters from the range a-z specifying the positions of the five rotors inserted into the Typex. Example `erhzh`.
+SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-u, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
+KL7 | A string of eight characters from the range of a-z. Example `gabmbbbb`.
+
 ### M4 Enigma
 ```
   --rotors arg                      Enigma rotors
@@ -66,6 +76,8 @@ The command line simulator uses the same code to parse command line parameters a
   --plugs arg                       Enigma Steckerbrett
 ```
 `--rotors` is a string consisting of 5 digits. The last three have to be between 1-8 and no value may appear twice. The first has to be either 1 (UKW B dünn) or 2 (UKW C dünn). The second specifies the greek wheel an can therefore be either 1 (Beta) or 2 (Gamma). `--rings` has to be a string of 4 characters between a-z. `--plugs` has to consist of an even number of characters (or zero, use "" as parameter value) from a-z where each character may appear at most once. Each pair of consecutive characters is interpreted as a plug on the Steckerbrett.
+
+The position of the visible rotors optionally specified by `-p` has to consist of four characters from the range a-z.
 
 ### M3 and Services Enigma
 ```  
@@ -81,12 +93,16 @@ The allowed value for the parameter `--plugs` is influenced by the value of the 
 
 The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
 
+The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
+
 ### Abwehr Enigma
 ```
   --rotors arg                      Enigma rotors
   --rings arg                       Enigma ring settings
 ```
 `--rotors` is a string consisting of 3 digits from the range 1-3 where each digit must appear exactly once. `--rings` has to be a string of 4 characters between a-z.
+
+The position of the visible rotors optionally specified by `-p` has to consist of four characters from the range a-z.
 
 ### Tirpitz Enigma
 ```
@@ -95,12 +111,16 @@ The parameter `--ukwdperm` determines the wiring of the UKW D and has to be spec
 ```
 `--rotors` is a string consisting of 3 digits from the range 1-8 where each digit may appear at most once. `--rings` has to be a string of 4 characters between a-z.
 
+The position of the visible rotors optionally specified by `-p` has to consist of four characters from the range a-z.
+
 ### Railway Enigma
 ```
   --rotors arg                      Enigma rotors
   --rings arg                       Enigma ring settings
 ```
 `--rotors` is a string consisting of 3 digits from the range 1-3 where each digit must appear exactly once. `--rings` has to be a string of 4 characters between a-z.
+
+The position of the visible rotors optionally specified by `-p` has to consist of four characters from the range a-z.
 
 ### KD Enigma
 ```  
@@ -110,6 +130,7 @@ The parameter `--ukwdperm` determines the wiring of the UKW D and has to be spec
 ```
 `--rotors` is a string consisting of 3 digits from the range 1-6 where each digit must appear exactly once. `--rings` has to be a string of 3 characters between a-z. The value of `--ukwdperm` has the same format as described in the section for the M3 and Services Enigma.
 
+The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
 
 # rotorsim
 
