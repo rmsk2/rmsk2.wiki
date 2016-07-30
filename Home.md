@@ -24,7 +24,7 @@ On top of that a test program (called rmsk) is provided that performs unit tests
 
 For your own experiments a small tool called randperm has been implemented which prints a set of (pseudo)random permutations of different types (permutations, involutions, fixed point free permutations) of the standard latin alphabet.
 
-For longer messages or for experiments that require a level of automation or scriptability generic command line tools (rotorsim for message processing and rotorstate for generating and saving rotor machine states) for all machines implemented by rotorvis and enigma are part of the package.
+For longer messages or for experiments that require a level of automation or scriptability [generic command line tools](https://github.com/rmsk2/rmsk2/wiki/clittools) (rotorsim for message processing and rotorstate for generating and saving rotor machine states) for all machines implemented by rotorvis and enigma are part of the package.
 
 A python3 interface to the C++ implementation of all the rotor machines is also provided.
 
