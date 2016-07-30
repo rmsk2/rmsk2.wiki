@@ -54,10 +54,18 @@ rotorsim not only is able to read state information from stdin but also input da
 In order to facilitate this mode of operation rotorstate can also pipe input information either contained in a file (use `-i`) or from its own stdin (use `--pipe`) to stdout in such a way that rotorsim can make use of it as input data for an en- or decryption.
 
 ## Configuration information
-This section details the format used to describe rotor machine state information in rotorsim. 
+This section details the format used to describe rotor machine state information in rotorstate. 
 
 ### All non Enigma machines as implemented by rotorvis
-The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis.
+The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis. The value of flags in the configuration dialog has to be specified by using true or false as the value of the command line parameter.
+
+### M4 Enigma
+```
+  --rotors arg                      Enigma rotors
+  --rings arg                       Enigma ring settings
+  --plugs arg                       Enigma Steckerbrett
+```
+--rotors is a string consisting of 5 digits. The last three have to be between 1-8 and no value may appear twice. The first has to be either 1 (UKW B dünn) or 2 (UKW C dünn). The second specifies the greek wheel an can therefore be either 1 (Beta) or 2 (Gamma). --rings has to be a string of 4 characters between a-z. --plugs has to consist of an even number of characters (or zero, use "" as parameter value) from a-z where each character may appear at most once. Each pair of characters is interpreted as a plug on the Steckerbrett.
 
 # rotorsim
 
