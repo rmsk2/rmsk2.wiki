@@ -67,7 +67,7 @@ SIGABA | A string of 15 characters. The first five are digits and specify the po
 Nema | A string of 10 characters from the range a-z specifying the positions of the contact an drive wheels. Example `mqqpzqsoev`.
 Typex | A string of five characters from the range a-z specifying the positions of the five rotors inserted into the Typex. Example `erhzh`.
 SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-u, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
-KL7 | A string of eight characters from the range of a-z. Example `gabmbbbb`.
+KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
 
 ### M4 Enigma
 ```
@@ -193,3 +193,5 @@ Rotor positions: rtz
 ```
 
 The first part in each line hints to the purpose of the information the second (in round brackets) names the command line parameter to use in rotorstate and after the colon the value of that parameter follows.
+
+The last line contains a string specifying the rotor position reached. There is a quirk with respect to the KL7. When using `getconfig` each returned character can be either from the range a-z or the range 0-9. The reason for this is that KL7 rotors have 36 contacts and can therefore be at any of 36 positions.
