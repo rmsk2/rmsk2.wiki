@@ -209,7 +209,7 @@ Rotor positions: rtz
 
 The first part in each line hints to the purpose of the information the second (in round brackets) names the command line parameter to use in rotorstate and after the colon the value of that parameter follows.
 
-The last line contains a string specifying the rotor position reached.
+The last line contains a string specifying the rotor position reached. When setting up the graphical KL7 simulator implemented by rotorvis (or use another simulator) remember the information from the "All non Enigma machines as implemented by rotorvis" section on how to translate the numeric values into positions relative to ones that are marked with a character.
 
 ### Modifying SIGABA and KL7 states
 The SIGABA has built in support for setting up the machine in such a way that en- decryptions start at a pseudorandom cipher rotor position. rotorsim allows to perform this kind of setup using the command `sigabasetup`. The parameter `-r` specifies the number (1-5) of the control rotor to step. `-n` specifies how many times it is to be stepped. Use `-s` oder `--state-progression` to save the new state.
