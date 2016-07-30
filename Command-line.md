@@ -7,7 +7,9 @@ The second program rotorstate is intended to create the rotor machine state file
 # rotorstate
 Below the help message is shown that is generated when rotorstate is called with `-h` or `--help`
 ```
-First parameter has to be machine type. Valid values are: Abwehr KD KL7 M3 M4 Nema Railway SG39 SIGABA Services Tirpitz Typex 
+First parameter has to be machine type. Valid values are:
+
+Abwehr KD KL7 M3 M4 Nema Railway SG39 SIGABA Services Tirpitz Typex 
 
 Allowed options:
   -h [ --help ]                     Produce help message
@@ -33,7 +35,6 @@ rotorstate M4 -i test_data.txt --rotors 11241 --rings aaav --plugs atbldfgjhmnwo
 echo thisisatest | rotorstate KL7 --random -o egal.ini --pipe --stdout | rotorsim encrypt -g 5
 rotorstate KL7 -h
 ```
-
 # rotorsim
 Below the help message is shown that is generated when rotorstate is called with `-h` or `--help`
 ```
