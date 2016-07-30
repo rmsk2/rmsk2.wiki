@@ -69,7 +69,7 @@ Typex | A string of five characters from the range a-z specifying the positions 
 SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-u, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
 KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
 
-A KL7 rotor has two rings attached to it: The alphabetic ring and a notch ring. On the alphabetic ring 26 positions where marked with a-z and ten positions where not marked or empty. In keying material the empty positions were referenced by appending a + to the marking of the position that preceded the empty position. For reasons of consistency with other rotor machines rmsk2 can not use this notation when displaying or setting rotor positions for a KL7. Each of the ten empty position is assigned a digit instead. The following table shows how one can translate between the two notations.
+A KL7 rotor has two rings attached to it: The alphabetic ring and a notch ring. On the alphabetic ring 26 positions where marked with a-z and ten positions where not marked or empty. In keying material the empty positions were referenced by appending a + sign to the marking of the position that preceded the empty position. For reasons of consistency with other rotor machines rmsk2 can not use this notation when displaying or setting rotor positions for a KL7. Each of the ten empty position is assigned a digit instead. The following table shows how one can translate between the two notations.
 
 Numeric | + Notation
 --- | ---
