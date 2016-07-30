@@ -65,7 +65,7 @@ The command line simulator uses the same code to parse command line parameters a
   --rings arg                       Enigma ring settings
   --plugs arg                       Enigma Steckerbrett
 ```
---rotors is a string consisting of 5 digits. The last three have to be between 1-8 and no value may appear twice. The first has to be either 1 (UKW B dünn) or 2 (UKW C dünn). The second specifies the greek wheel an can therefore be either 1 (Beta) or 2 (Gamma). --rings has to be a string of 4 characters between a-z. --plugs has to consist of an even number of characters (or zero, use "" as parameter value) from a-z where each character may appear at most once. Each pair of consecutive characters is interpreted as a plug on the Steckerbrett.
+`--rotors` is a string consisting of 5 digits. The last three have to be between 1-8 and no value may appear twice. The first has to be either 1 (UKW B dünn) or 2 (UKW C dünn). The second specifies the greek wheel an can therefore be either 1 (Beta) or 2 (Gamma). `--rings` has to be a string of 4 characters between a-z. `--plugs` has to consist of an even number of characters (or zero, use "" as parameter value) from a-z where each character may appear at most once. Each pair of consecutive characters is interpreted as a plug on the Steckerbrett.
 
 ### M3 and Services Enigma
 ```  
@@ -75,9 +75,9 @@ The command line simulator uses the same code to parse command line parameters a
   --usesuhr arg                     Uses Uhr (true/false)
   --ukwdperm arg                    UKW D permutation
 ```
-In contrast to the M4 the Services and the M3 Enigma were able to use the Enigma Uhr and the Umkehrwalze D which has the consequence that the allowed command line parameters differ slightly. In both machines the --rotors parameter has to be a string of 4 digits where the last three have to be from the range 1-5 (Services) or 1-8 (M3) and no digit may appear twice. The first digit can be either 1 (UKW B), 2 (UKW C) or 3 (UKW D). The --rings parameter is a three letter string form the range a-z.
+In contrast to the M4 the Services and the M3 Enigma were able to use the Enigma Uhr and the Umkehrwalze D which has the consequence that the allowed command line parameters differ slightly. In both machines the `--rotors` parameter has to be a string of 4 digits where the last three have to be from the range 1-5 (Services) or 1-8 (M3) and no digit may appear twice. The first digit can be either 1 (UKW B), 2 (UKW C) or 3 (UKW D). The `--rings` parameter is a three letter string form the range a-z.
 
-The allowed value for the parameter --plugs is influenced by the value of the parameter --usesuhr. If the value of that parameter is `true` then the --plugs parameter has to contain the Uhr dial position as a one or two digit number followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If --usesuhr is false then the --plugs parameter has the format described in the M4 section. 
+The allowed value for the parameter `--plugs` is influenced by the value of the parameter `--usesuhr`. If the value of that parameter is `true` then the `--plugs` parameter has to contain the Uhr dial position as a one or two digit number from the range 0-39 followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If `--usesuhr` is `false` then the `--plugs` parameter has the format described in the M4 section. 
 
 # rotorsim
 
