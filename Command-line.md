@@ -69,7 +69,7 @@ Typex | A string of five characters from the range a-z specifying the positions 
 SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-u, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
 KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
 
-A KL7 rotor has two rings attached to it: The alphabetic ring and a notch ring. On the alphabetic ring 26 positions where marked with a-z and ten positions where not marked or empty. In keying material the empty positions were referenced by appending a + sign to the marking of the position that preceded the empty position. For reasons of consistency with other rotor machines rmsk2 can not use this notation when displaying or setting rotor positions for a KL7. Each of the ten empty positions is assigned a digit instead. The following table shows how one can translate between the two notations.
+A KL7 rotor has two rings attached to it: The alphabetic ring and a notch ring. On the alphabetic ring 26 positions where marked with a-z and ten positions where not marked or empty. In keying material the empty positions were referenced by appending a + sign to the marking of the non empty position that preceded the empty position. For reasons of consistency with other rotor machines rmsk2 can not use this notation when displaying or setting rotor positions for a KL7. Each of the ten empty positions is assigned a digit instead. The following table shows how one can translate between the two notations.
 
 Numeric | + Notation
 --- | ---
@@ -209,7 +209,7 @@ Rotor positions: rtz
 
 The first part in each line hints to the purpose of the information the second (in round brackets) names the command line parameter to use in rotorstate and after the colon the value of that parameter follows.
 
-The last line contains a string specifying the rotor position reached. There is a quirk with respect to the KL7. When using `getconfig` each returned character can be either from the range a-z or the range 0-9. The reason for this is that KL7 rotors have 36 contacts and can therefore be at any of 36 positions.
+The last line contains a string specifying the rotor position reached.
 
 ### Modifying SIGABA and KL7 states
 The SIGABA has built in support for setting up the machine in such a way that en- decryptions start at a pseudorandom cipher rotor position. rotorsim allows to perform this kind of setup using the command `sigabasetup`. The parameter `-r` specifies the number (1-5) of the control rotor to step. `-n` specifies how many times it is to be stepped. Use `-s` oder `--state-progression` to save the new state.
