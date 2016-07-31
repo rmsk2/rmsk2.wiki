@@ -64,7 +64,7 @@ The optional rotor position that can be specified through the `-p` parameter has
 Machine | Format
 --- | ---
 SIGABA | A string of 15 characters. The first five are digits and specify the positions of the index rotors. The following 10 have to be from the range a-z and specify the positions of the control (5-9) and the cipher rotors (10-15). Example `09000kooonljqmj`.
-Nema | A string of 10 characters from the range a-z specifying the positions of the contact an drive wheels. Example `mqqpzqsoev`.
+Nema | A string of 10 characters from the range a-z specifying the positions of the contact and drive wheels. Example `mqqpzqsoev`.
 Typex | A string of five characters from the range a-z specifying the positions of the five rotors inserted into the Typex. Example `erhzh`.
 SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-u, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
 KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
