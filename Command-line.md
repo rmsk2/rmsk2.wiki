@@ -57,7 +57,7 @@ In order to facilitate this mode of operation rotorstate can also pipe input inf
 This section details the format used to describe rotor machine state information in rotorstate. 
 
 ### All non Enigma machines as implemented by rotorvis
-The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis. Boolean configuration values which are represented as check boxes in the configuration dialog of rotorvis have to be specified on the command line by using true or false as the value of the parameter.
+The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. For information on how to format the values of the necessary command line parameters you can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis. Boolean configuration values which are represented as check boxes in the configuration dialog of rotorvis have to be specified on the command line by using true or false as the value of the parameter.
 
 The optional rotor position that can be specified through the `-p` parameter has to be formatted as follows:
 
@@ -106,7 +106,7 @@ In contrast to the M4 the Services and the M3 Enigma were able to use the Enigma
 
 The allowed value for the parameter `--plugs` is influenced by the value of the parameter `--usesuhr`. If the value of that parameter is `true` then the `--plugs` parameter has to contain the Uhr dial position as a one or two digit number from the range 0-39 followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If `--usesuhr` is `false` then the `--plugs` parameter has the format described in the M4 section.
 
-The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
+The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters from the range a-z but without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
 
 The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
 
