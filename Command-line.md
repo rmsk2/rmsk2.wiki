@@ -211,7 +211,12 @@ The first part in each line hints to the purpose of the information the second (
 
 The last line contains a string specifying the rotor position reached. When using this information to set up the graphical KL7 simulator implemented by rotorvis (or another simulator) remember the information from the "All non Enigma machines as implemented by rotorvis" section on how to translate the numeric values into actual positions by referring to them in relation to rotor positions that are marked with a character.
 
-### Modifying SIGABA and KL7 states
+### Modifying machine states (especially important for SIGABA and KL7)
 The SIGABA has built in support for setting up the machine in such a way that en- decryptions start at a pseudorandom cipher rotor position. rotorsim allows to perform this kind of setup using the command `sigabasetup`. The parameter `-r` specifies the number (1-5) of the control rotor to step. `-n` specifies how many times it is to be stepped. Use `-s` oder `--state-progression` to save the new state.
 
-When using rotorsim to interoperate with other KL7 simulators it may be necessary to call the `step` command on a given state before performing en- or decryptions. See the corresponding section "Differences to the real machine and to other simulators" in the rotorvis help file for the KL7. The newly reached state has to be saved with the `-s` or `--state-progression` parameters.
+When using rotorsim to interoperate with other KL7 simulators it may be necessary to call the `step` command, which simply steps the machine a given number of times and outputs the reached rotor positions, on a given state before performing en- or decryptions. See the corresponding section "Differences to the real machine and to other simulators" in the rotorvis help file for the KL7. The newly reached state has to be saved with the `-s` or `--state-progression` parameters.
+
+### Getting information about permutations
+For any rotor machine its settings (including the current position of its rotors) determine a permutation of the input contacts of the machine to its output contacts. The `perm` command can be used to retrieve this permutation in numeric form. As all machines currently implemented by rotorsim map 26 input to 26 output contacts the output format simply specifies a permutation of 0-25 in the obvious way. 
+
+The parameter `-n` can be used to step the machine a given number of times and return the permutations reached at the corresponding rotor positions. If `-n 1` is used the current permutation is printed without stepping the rotors. For any parameter value n > 1 the machine is stepped n-1 times and n permutations are printed.
