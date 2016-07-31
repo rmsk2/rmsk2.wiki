@@ -57,7 +57,7 @@ In order to facilitate this mode of operation rotorstate can also pipe input inf
 This section details the format used to describe rotor machine state information in rotorstate. 
 
 ### All non Enigma machines as implemented by rotorvis
-The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis. The value of flags in the configuration dialog has to be specified by using true or false as the value of the command line parameter.
+The command line simulator uses the same code to parse command line parameters as is used in the configuration dialog of rotorvis. You can therefore consult the corresponding help files that can be viewed by selecting the entry "How to use this simulator ..." from the Help menu of rotorvis. Boolean configuration values which are represented as check boxes in the configuration dialog of rotorvis have to be specified on the command line by using true or false as the value of the parameter.
 
 The optional rotor position that can be specified through the `-p` parameter has to be formatted as follows:
 
