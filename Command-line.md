@@ -159,7 +159,7 @@ Allowed randomizer parameters: csp2900 csp889
 Currently the M3 Enigma, Services Enigma, SIGABA and Nema support randomization parameters.
 
 ### M3 and Services Enigma
-These machine types offer the randmization parameters `uhr` and `nouhr`. When `uhr` is used as a value for the `--randparm` option the generated random state uses the Enigma Uhr and contains a random Uhr dial position. When `nouhr` is used the generated machine state does not make use of the Uhr. When using `--random` the generated machine state does not make use of the Uhr.
+These machine types offer the randomization parameters `uhr` and `nouhr`. When `uhr` is used as a value for the `--randparm` option the generated random state uses the Enigma Uhr and contains a random Uhr dial position. When `nouhr` is used the generated machine state does not make use of the Uhr. When using `--random` the generated machine state does not make use of the Uhr.
 
 ### SIGABA
 The were two SIGABA variants: The original CSP889 and the improved CSP2900. Consequently there are the randomization parameters `csp889` and `csp2900` which allow to select the corresponding machine variant. `--random` always generates a CSP889 state.
