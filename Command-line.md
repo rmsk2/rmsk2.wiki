@@ -71,7 +71,7 @@ Machine | Format
 SIGABA | A string of 15 characters. The first five are digits and specify the positions of the index rotors. The following 10 have to be from the range a-z and specify the positions of the control (5-9) and the cipher rotors (10-15). Example `09000kooonljqmj`.
 Nema | A string of 10 characters from the range a-z specifying the positions of the contact and drive wheels. Example `mqqpzqsoev`.
 Typex | A string of five characters from the range a-z specifying the positions of the five rotors inserted into the Typex. Example `erhzh`.
-SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be form the range a-z. The 5th from the range a-y, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
+SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be from the range a-z. The 5th from the range a-y, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
 KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
 
 A KL7 rotor has two rings attached to it: The alphabetic ring and a notch ring. On the alphabetic ring 26 positions are marked with a-z and ten positions are not marked or empty. In keying material the empty positions were referenced by appending a + sign to the marking of the non empty position that precedes any empty position. For reasons of consistency with other rotor machines rmsk2 can not use this notation when displaying or setting rotor positions for a KL7. Each of the ten empty positions is assigned a digit instead. The following table shows how one can translate between the two notations.
@@ -237,10 +237,14 @@ The SIGABA has built in support for setting up the machine in such a way that en
 
 When using rotorsim to interoperate with other KL7 simulators it may be necessary to call the `step` command, which simply steps the machine a given number of times and outputs the reached rotor positions, on a given state before performing en- or decryptions. See the corresponding section "Differences to the real machine and to other simulators" in the rotorvis help file for the KL7. The newly reached state has to be saved with the `-s` or `--state-progression` parameters. The `step` command can be used with all rotor machines simulated by rotorsim.
 
-### Getting information about permutations
+## Getting information about permutations
 For any rotor machine its settings (including the current position of its rotors) determine a permutation of the input contacts of the machine to its output contacts. The `perm` command can be used to retrieve this permutation in numeric form. As all machines currently implemented by rotorsim map 26 input to 26 output contacts the output format simply specifies a permutation of 0-25 in the obvious way. 
 
 The parameter `-n` can be used to step the machine a given number of times and return the permutations reached at the corresponding rotor positions. If `-n 1` is used the current permutation is printed without stepping the rotors. For any parameter value n > 1 the machine is stepped n-1 times and n permutations are printed.
+
+## Providing input to rotorsim
+### Space characters 
+The Typex, KL7 and SIGABA machines interpret some input characters during an encryption operation as a space (Typex: X, SIGABA/KL7: Z). rotorsim therefore allows to use the space character in input data for these machines when doing encryptions but this in turn means that X in case of the Typex and Z in case of the American machines is ignored in input data. When doing decryptions all characters from the range A-Z are allowed as input.
 
 ### Letters and figures mode
 Some machines (KL7, Typex) have a letters and a figures mode when processing encryption input. The Typex for instance switches into figures mode when the Z key is pressed and switches back into letters mode when V is pressed. The command line simulators support switching to figures mode and back in a machine independent way through the special characters `>` and `<`. When the simulator encounters `>` in the input data while doing encryptions the underlying machine is switched into figures mode. It is switched back to letters mode when a `<` character is encountered. These special characters are not needed (and do not work) when the simulator decrypts a ciphertext.
