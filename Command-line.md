@@ -40,6 +40,8 @@ rotorstate Services -o services_verification_test.ini --randparm uhr
 rotorstate M4 -i test_data.txt --rotors 11241 --rings aaav --plugs atbldfgjhmnwopqyrzvx | rotorsim encrypt -g 4 -p vjna
 echo thisisatest | rotorstate KL7 --random -o egal.ini --pipe --stdout | rotorsim encrypt -g 5
 rotorstate KL7 -h
+
+Use rotorstate <machine_type> -h to also get additional information about machine specific options.
 ```
 When a valid machine type is specified as the first parameter and `-h` or `--help` is given then additional information is printed about the command line parameters that can be used to describe the state of a machine of the given type. In case of an M4 Enigma this looks as follows:
 ```
