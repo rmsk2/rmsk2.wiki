@@ -17,6 +17,9 @@ Abwehr KD KL7 M3 M4 Nema Railway SG39 SIGABA Services Tirpitz Typex
 Allowed options:
   -h [ --help ]                     Produce help message
   --random                          Generate random machine state. Optional.
+  --randparm arg                    Generate random machine state using the 
+                                    string supplied as the value of this option
+                                    as a parameter. Optional.
   -p [ --positions ] arg (=xnoposx) Desired positions of settable rotors.
   -i [ --input-file ] arg           Read input data from this file and pipe it 
                                     to stdout. Optional. stdin used if missing 
@@ -33,7 +36,7 @@ Examples:
 
 echo vonvonjl | rotorstate M4 --pipe --rotors 11241 --rings aaav --plugs atbldfgjhmnwopqyrzvx | rotorsim encrypt -g 4 -p vjna
 rotorstate M4 -o m4_verification_test.ini --rotors 11241 --rings aaav --plugs atbldfgjhmnwopqyrzvx -p fgtu
-rotorstate M4 -o m4_verification_test.ini --random
+rotorstate Services -o services_verification_test.ini --randparm uhr
 rotorstate M4 -i test_data.txt --rotors 11241 --rings aaav --plugs atbldfgjhmnwopqyrzvx | rotorsim encrypt -g 4 -p vjna
 echo thisisatest | rotorstate KL7 --random -o egal.ini --pipe --stdout | rotorsim encrypt -g 5
 rotorstate KL7 -h
@@ -147,10 +150,26 @@ The position of the visible rotors optionally specified by `-p` has to consist o
 
 The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
 
+## Generating random machine states
+rotorstate allows to generate random machine states either by using the `--random` or the `--randparm` command line options. The `--randparm` option allows to influence the randomization process through a parameter which is passed down to the appropriate piece of software that implements state randomization for the chosen machine type. The `--random` option uses a default parameter for that purpose. rotorstate also prints information about supported randomization parameters when a valid machine type is given as the first command line parameter and additionally the `-h` option is used. In case of the SIGABA this looks as follows:
+
+```  
+Allowed randomizer parameters: csp2900 csp889 
+```
+Currently the M3 Enigma, Services Enigma, SIGABA and Nema support randomization parameters.
+
+### M3 and Services Enigma
+These machine types offer the randmization parameters `uhr` and `nouhr`. When `uhr` is used as a value for the `--randparm` option the generated random state uses the Enigma Uhr and contains a random Uhr dial position. When `nouhr` is used the generated machine state does not make use of the Uhr. When using `--random` the generated machine state does not make use of the Uhr.
+
+### SIGABA
+The were two SIGABA variants: The original CSP889 and the improved CSP2900. Consequently there are the randomization parameters `csp889` and `csp2900` which allow to select the corresponding machine variant. `--random` always generates a CSP889 state.
+
+### Nema
+The Nema was issued with different sets of wired rotors and notch rings depending on the intended purpose of the machine. Some were used for training and some were kept under wraps and would only be issued in case of a war. Therefore there are the randomization parameters `training` and `war` which make sure that the rotor/notch ring sets of the corresponding variants are used. `--random` always generates random settings for the war model.
+
 # rotorsim
 
 ## Getting help
-
 Below the help message is shown that is generated when rotorsim is called with `-h` or `--help`
 ```
 Allowed options:
