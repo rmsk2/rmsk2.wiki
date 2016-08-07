@@ -151,7 +151,7 @@ The position of the visible rotors optionally specified by `-p` has to consist o
 The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
 
 ## Generating random machine states
-rotorstate allows to generate random machine states either by using the `--random` or the `--randparm` command line options. The `--randparm` option allows to influence the randomization process through a parameter which is passed down to the appropriate piece of software that implements state randomization for the chosen machine type. The `--random` option uses a default parameter for that purpose. rotorstate also prints information about supported randomization parameters when a valid machine type is given as the first command line parameter and additionally the `-h` option is used. In case of the SIGABA this looks as follows:
+rotorstate allows to generate random machine states either by using the `--random` or the `--randparm` command line options. The `--randparm` option allows to influence the randomization process through a parameter which is passed down to the appropriate piece of software that implements state randomization for the chosen machine type. The `--random` option uses a default parameter for that purpose. rotorstate also prints information about supported randomization parameters when a valid machine type is given as the first command line parameter and additionally the `-h` option is used. In case of the SIGABA the following text is added to the help message:
 
 ```  
 Allowed randomizer parameters: csp2900 csp889 
