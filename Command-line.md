@@ -122,7 +122,7 @@ The position of the visible rotors optionally specified by `-p` has to consist o
   --plugs arg                       Enigma Steckerbrett
   --ukwdperm arg                    UKW D permutation
 ```
-In contrast to the M4 the M3 Enigma was able to use the Umkehrwalze D which has the consequence that the allowed command line parameters for the M3 Enigma differ slightly from the ones valid for an M4. The values for the `--rotors` and `--plugs` parameter have the same format as described in the M4 section. 
+In contrast to the M4 the M3 Enigma was able to use the Umkehrwalze D which has the consequence that the allowed command line parameters for the M3 Enigma differ slightly from the ones valid for an M4. The values for the `--rotors` and `--plugs` parameters have the same format as described in the M4 section. 
 
 The parameter `--ukwdperm` determines the wiring of the UKW D and has the same format as defined in the section describing the settings for the Services Enigma.
 
