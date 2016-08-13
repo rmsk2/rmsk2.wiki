@@ -158,7 +158,7 @@ rotorstate allows to generate random machine states either by using the `--rando
 ```  
 Allowed randomizer parameters: csp2900 csp889 
 ```
-Currently the M3 Enigma, Services Enigma, SIGABA and Nema support randomization parameters.
+Currently the M3 Enigma, Services Enigma, SIGABA, SG39 and Nema support randomization parameters.
 
 ### M3 and Services Enigma
 These machine types offer the randomization parameters `uhr`, `nouhr`, `uhronly`, `basic`, `ukwdonly` and `fancy`. 
@@ -176,6 +176,9 @@ The were two SIGABA variants: The original CSP889 and the improved CSP2900. Cons
 
 ### Nema
 The Nema was issued with different sets of wired rotors and notch rings depending on the intended purpose of the machine. Some were used for training and some were kept under wraps and would only be issued in case of a war. Therefore there are the randomization parameters `training` and `war` which make sure that the rotor/notch ring sets of the corresponding variants are used. `--random` always generates random settings for the war model.
+
+### SG39
+The SG39 simulator supports three randomizer parameters `one`, `two` and `three`. These describe which rotor is the fast rotor, i.e. moves each time a character is processed. The default when simply using `--random` is to randomly choose one of the three moving rotors to be the fast one.  
 
 # rotorsim
 
