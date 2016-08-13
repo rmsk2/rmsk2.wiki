@@ -122,9 +122,9 @@ The position of the visible rotors optionally specified by `-p` has to consist o
   --plugs arg                       Enigma Steckerbrett
   --ukwdperm arg                    UKW D permutation
 ```
-In contrast to the M4 the M3 Enigma was able to use the Umkehrwalze D which has the consequence that the allowed command line parameters for the M3 Enigma differ slightly from the ones valid for an M4. The values for the `--rotors` and `--plugs` parameter has the same format as described in the M4 section. 
+In contrast to the M4 the M3 Enigma was able to use the Umkehrwalze D which has the consequence that the allowed command line parameters for the M3 Enigma differ slightly from the ones valid for an M4. The values for the `--rotors` and `--plugs` parameter have the same format as described in the M4 section. 
 
-The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters from the range a-z but without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
+The parameter `--ukwdperm` determines the wiring of the UKW D and has the same format as defined in the section describing the settings for the Services Enigma.
 
 The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
 
@@ -173,8 +173,8 @@ Allowed randomizer parameters: csp2900 csp889
 ```
 Currently the M3 Enigma, Services Enigma, SIGABA, SG39 and Nema support randomization parameters.
 
-### M3 and Services Enigma
-These machine types offer the randomization parameters `uhr`, `nouhr`, `uhronly`, `basic`, `ukwdonly` and `fancy`. 
+### Services Enigma
+These machine type offers the randomization parameters `uhr`, `nouhr`, `uhronly`, `basic`, `ukwdonly` and `fancy`. 
 
 When `uhr` is used as a value for the `--randparm` option the generated random state uses the Enigma Uhr as well as potentially Umkehrwalze D. When `nouhr` is used the generated machine state does not make use of the Uhr but still allows for Umkehrwalze D. 
 
@@ -183,6 +183,9 @@ The options `basic` and `uhronly` make sure that the generated machine state doe
 Finally the options `fancy` and `ukwdonly` ensure that the generated machine state makes use of Umkehrwalze D. `ukwdonly` excludes the Uhr and `fancy` includes it.
 
 When using `--random` the generated machine state adheres to the rules set out in the description of the `nouhr` randomizer parameter.
+
+### M3 Enigma
+The M3 Enigma offers two randomization parameters `basic` and `ukwdonly`. The first excludes the UKW D from the generated state, the second forces that the UKW D is used. If the command line parameter `--random` is used then any of the possible choices for the UKW (UKW B, UKW C or UKW D) is chosen at random.
 
 ### SIGABA
 The were two SIGABA variants: The original CSP889 and the improved CSP2900. Consequently there are the randomization parameters `csp889` and `csp2900` which allow to select the corresponding machine variant. `--random` always generates a CSP889 state.
