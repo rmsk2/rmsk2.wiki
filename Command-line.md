@@ -99,7 +99,7 @@ Numeric | + Notation
 
 The position of the visible rotors optionally specified by `-p` has to consist of four characters from the range a-z.
 
-### M3 and Services Enigma
+### Services Enigma
 ```  
   --rotors arg                      Enigma rotors
   --rings arg                       Enigma ring settings
@@ -107,9 +107,22 @@ The position of the visible rotors optionally specified by `-p` has to consist o
   --usesuhr arg                     Uses Uhr (true/false)
   --ukwdperm arg                    UKW D permutation
 ```
-In contrast to the M4 the Services and the M3 Enigma were able to use the Enigma Uhr and the Umkehrwalze D which has the consequence that the allowed command line parameters for M3/Services differ slightly from the ones valid for an M4. In both machines the `--rotors` parameter has to be a string of 4 digits where the last three have to be from the range 1-5 (Services) or 1-8 (M3) and no digit may appear twice. The first digit can be either 1 (UKW B), 2 (UKW C) or 3 (UKW D). The `--rings` parameter is a three letter string form the range a-z.
+In contrast to the M4 the Services Enigma was able to use the Enigma Uhr and the Umkehrwalze D which has the consequence that the allowed command line parameters for Services differ slightly from the ones valid for an M4. The `--rotors` parameter has to be a string of 4 digits where the last three have to be from the range 1-5 and no digit may appear twice. The first digit can be either 1 (UKW B), 2 (UKW C) or 3 (UKW D). The `--rings` parameter is a three letter string from the range a-z.
 
 The allowed value for the parameter `--plugs` is influenced by the value of the parameter `--usesuhr`. If the value of that parameter is `true` then the `--plugs` parameter has to contain the Uhr dial position as a one or two digit number from the range 0-39 followed by `:` at the beginning of the parameters value (example: `27:adcnetflgijvkzpuqywx`). If `--usesuhr` is `false` then the `--plugs` parameter has the format described in the M4 section.
+
+The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters from the range a-z but without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
+
+The position of the visible rotors optionally specified by `-p` has to consist of three characters from the range a-z.
+
+### M3 Enigma
+```  
+  --rotors arg                      Enigma rotors
+  --rings arg                       Enigma ring settings
+  --plugs arg                       Enigma Steckerbrett
+  --ukwdperm arg                    UKW D permutation
+```
+In contrast to the M4 the M3 Enigma was able to use the Umkehrwalze D which has the consequence that the allowed command line parameters for the M3 Enigma differ slightly from the ones valid for an M4. The values for the `--rotors` and `--plugs` parameter has the same format as described in the M4 section. 
 
 The parameter `--ukwdperm` determines the wiring of the UKW D and has to be specified even if UKW D is not in use in the specific machine configuration. The format used is a string of 24 characters from the range a-z but without the characters `y` and `j` where each character appears exactly once. `azbpcxdqetfogshvirknlmu` may be used as a default.
 
