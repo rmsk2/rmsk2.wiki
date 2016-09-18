@@ -45,7 +45,7 @@ optional arguments:
                         Path to TLV server binary
 ```
 
-# Hoe to find the TLV server
+# How to find the TLV server
 
 The `--tlv-server` option allows to specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If it is omitted the following algorithm is used to determine the location of this program:
 
