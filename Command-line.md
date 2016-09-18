@@ -72,7 +72,7 @@ SIGABA | A string of 15 characters. The first five are digits and specify the po
 Nema | A string of 10 characters from the range a-z specifying the positions of the contact and drive wheels. Example `mqqpzqsoev`.
 Typex | A string of five characters from the range a-z specifying the positions of the five rotors inserted into the Typex. Example `erhzh`.
 SG39 | A string of seven characters that specify the positions of the four rotors and the three drive wheels. The first four characters have to be from the range a-z. The 5th from the range a-y, the 6th from the range a-w and the 7th from the range a-u. Example `frqdaph`.
-KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl`.
+KL7 | A string of eight characters from the range of a-z0-9. Example `ite8dywl` or a string of seven characters from the range a-z. When a seven character string is used the position of the 4th, the stationary, rotor is not changed.
 
 A KL7 rotor has two rings attached to it: The alphabetic ring and a notch ring. On the alphabetic ring 26 positions are marked with a-z and ten positions are not marked or empty. In keying material the empty positions were referenced by appending a + sign to the marking of the non empty position that precedes any empty position. For reasons of consistency with other rotor machines rmsk2 can not use this notation when displaying or setting rotor positions for a KL7. Each of the ten empty positions is assigned a digit instead. The following table shows how one can translate between the two notations.
 
