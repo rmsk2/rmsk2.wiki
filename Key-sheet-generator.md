@@ -1,3 +1,5 @@
+# The GUI version
+
 Here a screenshot of the key sheet generator as it used to create a key sheet for the KL7. The generator is not only able to create sheets for a single month, it can also generate sheets for a whole year.
 
 ![Screenshot of key sheet generator](https://github.com/rmsk2/rmsk2/wiki/keygen.png)
@@ -9,6 +11,8 @@ In addition to create the key sheets, which are ultimately intended to  be used 
 In order to start the GUI key sheet generator type:
 
     python3 keygen.py &
+
+# The command line version
 
 There is also a command line version of the key sheet generator which can be executed by issuing the command `python3 keysheetgen.py`. By specifiying the option `--help` or `-h` you can retrieve the following usage information:
 
@@ -40,6 +44,8 @@ optional arguments:
   --tlv-server TLV_SERVER
                         Path to TLV server binary
 ```
+
+# Hoe to find the TLV server
 
 The `--tlv-server` option allows to specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If it is omitted the following algorithm is used to determine the location of this program:
 
