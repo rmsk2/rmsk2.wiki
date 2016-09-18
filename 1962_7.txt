@@ -1,0 +1,38 @@
+
+                                      TOP SECRET NATO Key Nr. 541 
+                                              for July 1962
+--------------------------------------------------------------------------------------------------------
+|Day | Rotors  |   Alphabet Ring Pos    |  Notch Rings   |Notch Ring Pos |Basic Alignment |36-45 Check |
+--------------------------------------------------------------------------------------------------------
+|31  |hdclmiba |25 18 5 32 14 31 30 26  |4 8 3 9 1 6 11  |pig+pjo+p      |FAPWEIN         |QFQIY LURRN |
+|30  |cfmaikhl |36 6 17 11 27 29 1 35   |5 11 7 3 10 8 4 |de+eho+g+j     |HNKXMLJ         |AHOLE RPLVL |
+|29  |bcagkjml |19 7 32 24 33 7 11 28   |1 7 10 11 9 5 6 |vqfoapr+       |NBFVSKY         |GQHDL QEIYG |
+|28  |ehjfkmld |21 12 22 5 19 33 12 22  |2 11 6 5 9 10 4 |jtt+bhz+e      |MBJFRWF         |PQMTW BEWJD |
+|27  |mchigfle |23 30 36 15 28 32 13 29 |6 7 5 4 9 8 11  |w+ifwlqj       |OLBRCXF         |HZCFC XPRVG |
+|26  |ecgaidkb |32 22 33 8 7 10 9 34    |8 9 6 11 5 4 1  |jdj+wcgx       |FFAEZQY         |XBKHS ELKVV |
+|25  |idhglbac |22 13 35 19 3 1 14 32   |2 11 7 3 9 1 5  |tapnwm+e+      |LHPSFJC         |UKEPU BJHXK |
+|24  |jleimdgf |20 17 31 22 5 10 8 30   |4 9 1 7 11 3 6  |o+b+b+e+jaq    |IGNKEQK         |VLVIF OJSPA |
+|23  |lcfdkjma |14 33 9 13 31 30 34 19  |2 7 8 10 5 9 6  |ye+sw+lrb      |FHUHUSR         |JOFVZ XRYUX |
+|22  |ecgdkiah |7 6 23 27 30 7 8 28     |3 4 5 9 7 1 11  |kkyj+fur       |RICCNKK         |GTKGD TNBSH |
+|21  |jeigmfab |16 27 36 9 22 36 8 36   |7 10 2 6 4 1 8  |it+o+qz+r+w+   |VNTBKOJ         |ALEGO HPBVL |
+|20  |lhagbcie |19 6 23 25 30 15 3 18   |4 5 10 6 3 11 2 |t+mj+t+ot+w+   |RAYJPUT         |EESDR GVHMN |
+|19  |mgliaedb |36 25 20 5 32 16 25 28  |7 9 6 10 2 4 8  |xt+oce+b+o+    |ACXBWKL         |WJXAJ XWSMG |
+|18  |jehmfidg |34 20 22 29 30 1 36 5   |1 4 6 11 2 9 7  |bje+wj+m+o+    |PUSCLBS         |QQXRY CZJTI |
+|17  |bjdmgcfh |12 29 6 29 24 27 6 19   |5 6 2 10 3 8 4  |ut+yzgfs       |JKXXXDC         |VRHSG QXYYD |
+|16  |gckidhjb |29 11 7 21 32 27 24 7   |10 7 1 5 3 2 9  |g+m+m+og+ke+   |VOJHXRL         |CVHUL NQRYQ |
+|15  |mfaikdbj |15 22 15 5 16 14 19 12  |3 7 8 9 6 2 10  |eb+g+aegw+     |CFAEJJF         |UGYCM KSEDL |
+|14  |lkgjciah |33 3 6 9 27 29 34 13    |2 1 4 11 10 8 3 |jlt+gb+pl      |KXUOUBG         |ZYIIS YIDFY |
+|13  |heajckgm |34 1 19 28 21 26 16 34  |7 11 6 5 10 1 8 |t+jwxaye+      |OYMFDJD         |XPIZA CXXDN |
+|12  |mfgcdjkh |16 27 31 12 20 13 35 14 |10 5 9 8 11 4 7 |t+r+t+m+qb+c   |NWFDXSC         |GXNRP RVDDY |
+|11  |lkjcedhg |16 8 28 23 36 22 27 36  |4 5 9 1 8 11 6  |xfddawu        |BCLRHQO         |PDDDU KOFNO |
+|10  |fmdkejhb |22 31 28 2 34 31 9 12   |7 4 6 2 8 10 9  |e+nkdqmt       |XPJJGHX         |QPDDH TSZEL |
+|09  |klgacdbe |26 32 6 32 26 3 17 31   |1 8 4 7 3 9 10  |osmhz+yx       |RMMXSOJ         |FLBIU INACX |
+|08  |ladhjifb |34 32 28 5 21 18 6 21   |4 6 8 11 10 7 9 |ow+e+e+seo+    |XJVJVFM         |TXCLO KAIRV |
+|07  |ekcjhmdf |6 16 18 5 33 6 4 18     |7 10 5 8 1 4 2  |sg+xo+j+t+e    |HKJYQPH         |UTMNP KSSMZ |
+|06  |mkgjfhdb |31 25 4 29 12 32 17 21  |3 7 6 1 2 4 9   |kfhddw+e+      |ODUEHJI         |ZEJRD WOANC |
+|05  |mdkiehlg |26 13 33 12 17 7 10 11  |6 7 10 3 4 11 1 |vsfw+jfy       |JXWCAHP         |RNSCB IBIDF |
+|04  |kfcidgle |16 19 19 18 25 13 5 30  |5 7 2 11 3 9 10 |g+rur+xb+j+    |VNDISNQ         |BRLZM CVFWN |
+|03  |ahjedigb |28 30 9 31 36 3 16 35   |8 9 11 2 3 6 5  |xsam+z+pq      |SYUQGEP         |RGYOI PKIPF |
+|02  |dalcmkfh |3 34 1 22 4 6 7 36      |5 6 11 9 1 3 4  |bvpmno+g       |QLCZMME         |IGPQA OGICM |
+|01  |kmljfhag |1 36 5 17 7 36 6 23     |9 11 5 6 7 2 8  |uvxfkfm+       |OPJUWAI         |VXPAX TDLMD |
+--------------------------------------------------------------------------------------------------------
