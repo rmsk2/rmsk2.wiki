@@ -2,4 +2,6 @@ Here a screenshot of the key sheet generator as it used to create a key sheet fo
 
 ![Screenshot of key sheet generator](https://github.com/rmsk2/rmsk2/wiki/keygen.png)
 
-The generator allows to create sheets in HTML or text format. As an example the key list for a Services Enigma in text format can be found [here](https://github.com/rmsk2/rmsk2/wiki/1942_4.txt).
+The generator allows to create sheets in HTML or text format. As an example the key list for a Services Enigma in text format can be found [here](https://github.com/rmsk2/rmsk2/wiki/1942_4.txt) and another for a KL7 [here](https://github.com/rmsk2/rmsk2/wiki/1962_7.txt).
+
+I have not figured out yet how to make GitHub show linked HTML files correctly, so we have to do without an HTML example for now. 
