@@ -4,9 +4,47 @@ Here a screenshot of the key sheet generator as it used to create a key sheet fo
 
 The generator allows to create sheets in HTML or text format. As an example the key list for a Services Enigma in text format can be found [here](https://github.com/rmsk2/rmsk2/wiki/1942_4.txt) and another for a KL7 [here](https://github.com/rmsk2/rmsk2/wiki/1962_7.txt). I have not figured out yet how to make GitHub show linked HTML files as HTML and not text, so we have to do without an HTML example for now.
 
-In addition to create the key sheets, which are ultimately intended to  be used by a human operator of a simulated machine, the key sheet generator is also able to save the randomly generated machine states, from which the sheet contents was derived, as files which can be easily loaded by either enigma or rotorvis. To do that, the "Save state files" checkbox has to be checked.
+In addition to create the key sheets, which are ultimately intended to  be used by a human operator of a simulated machine, the key sheet generator is also able to save the randomly generated machine states, from which the sheet contents was derived, as files which can be easily loaded by either `enigma`, `rotorvis` or `rotorsim`. To do that, the "Save state files" checkbox has to be checked.
 
-In order to start the key sheet generator type:
+In order to start the GUI key sheet generator type:
 
     python3 keygen.py &
-    
+
+There is also a command line version of the key sheet generator which can be executed by issuing the command `python3 keysheetgen.py`. By specifiying the option `--help` or `-h` you can retrieve the following usage information:
+
+```
+usage: keysheetgen.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
+                      CLASSIFICATION [-s] [-o DIRECTORY NAME] [--html]
+                      [--tlv-server TLV_SERVER]
+                      {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+
+positional arguments:
+  {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+                        Type of machine to generate a keysheet for
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -y YEAR, --year YEAR  Year to appear on sheet
+  -m {1,2,3,4,5,6,7,8,9,10,11,12}, --month {1,2,3,4,5,6,7,8,9,10,11,12}
+                        Month to appear on sheet. Sheets for a whole year are
+                        generated when this option is not specified.
+  -n NET, --net NET     Net name to appear on sheet
+  -c CLASSIFICATION, --classification CLASSIFICATION
+                        Classification level to appear on sheet
+  -s, --save-states     Save machine states for each day of the month in
+                        output directory.
+  -o DIRECTORY NAME, --out DIRECTORY NAME
+                        Store keysheet and optionally state files in directory
+                        as named by this option and not stdout.
+  --html                Generate HTML not text output
+  --tlv-server TLV_SERVER
+                        Path to TLV server binary
+```
+
+The `--tlv-server` option allows to specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If it is omitted the following algorithm is used to determine the location of this program:
+
+1. Set the full path of the TLV server to `./tlv_rotorsim`.
+2. If there is an environment variable `TLVSERVER` use its contents as full path to the TLV server binary
+3. If there is a file `.tlvserverpath` in the users home directory then the contents of this file is used as the full path of the TLV server binary.
+
+This means that if there is a `.tlvserverpath` file and a `TLVSERVER` environment variable the `.tlvserverpath` file takes precedence. The same algorithm is also used by the GUI version of the key sheet generator. If you want to change this behavior you have to modify the function `get_tlv_server_path()` in the Python3 module [tlvobject.py](https://github.com/rmsk2/rmsk2/blob/master/tlvobject.py).
