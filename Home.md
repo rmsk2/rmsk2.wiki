@@ -28,6 +28,8 @@ For longer messages or for experiments that require a level of automation or scr
 
 A python3 interface to the C++ implementation of all the rotor machines is also provided.
 
+If you want to run your own encrypted communications network with your friends rmsk2 also contains a [key sheet generator](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator) for all simulated machines which allows you to generate text or HTML files that specify random machine settings for a month or a whole year.
+
 Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them.
 
 This software was written between 2008 and 2016 between by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
