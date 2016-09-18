@@ -1,0 +1,38 @@
+
+                    STRENG GEHEIM Maschinenschlüssel Nr. 476 
+                                 für April 1942
+---------------------------------------------------------------------------------
+|Tag |Walzenlage  |Ringstellung |        Steckerbrett          |  Kenngruppen   |
+---------------------------------------------------------------------------------
+|31  |B IV III II |07 13 07     |AQ BI CG DS EX HM JO NY PU WZ |lkx roz iyl gdr |
+|30  |B V II IV   |14 13 09     |AC BT EX FG IV JO KP LS MW NR |iub zmi rfx lds |
+|29  |B III V II  |12 02 22     |DF EO GX HM IP JW KN LR TV YZ |ndk jtq vzm ynr |
+|28  |B V III II  |16 19 14     |AX BS CO FK GZ HQ IJ LU NV PY |lvr dmw ued itq |
+|27  |C IV II V   |10 10 12     |AP BE FL GK IM JX NO QU TY WZ |wsq dlg tad wxt |
+|26  |B I V II    |07 05 14     |AZ BS CQ EJ GU HP KY MT NW OR |szy osu tmq fre |
+|25  |C III IV V  |21 03 21     |BW CG DJ ER FT IX KU MV NY QS |uxt nsh dyl okc |
+|24  |C III V II  |08 06 04     |BY CL FP GR HM IX JS KW OQ TU |kpb hod fwh lmw |
+|23  |B II V IV   |25 14 03     |AY CR DI ET FX GL HZ JK NW OP |pge pio wpz rgl |
+|22  |B III I V   |26 01 16     |BW CY DE FL GU HS KT MV OP RX |awz kcq ubi vla |
+|21  |C V IV III  |24 08 11     |AC BZ FH GU IW KN MT OS PY RX |zne ogt xqf nsz |
+|20  |C V II I    |21 23 15     |AC BE GH IJ KS LX MW OT PV RY |zga ejp crk hsx |
+|19  |B II III IV |04 22 10     |AQ BY CS DH EX FN GW IR MU TZ |ipq qtn hev puw |
+|18  |B II III V  |10 24 10     |DE FM GH IU JS LN OQ PY VX WZ |znj jia xub jko |
+|17  |B I III V   |08 03 18     |AP BL CZ DG EV JQ KT MS NY WX |wln wvp obk ril |
+|16  |B III V I   |12 18 12     |AZ BF DN EQ GY HR JP KU MV SW |uag bvn ohb ynz |
+|15  |C V III I   |24 03 11     |AZ DG ER FK IT JX MP NV OU QW |plt otb msl eiw |
+|14  |C III V I   |06 26 01     |AY BR DZ EW FM GO HQ JP NT SV |egi ivf ukb utx |
+|13  |C IV II III |06 23 10     |AD BV CP EW GY HQ IX JN MT RS |nmq yeq xtk mkn |
+|12  |C II V IV   |05 05 09     |CR EL FZ GP HO IS JY KM QU WX |xwi dal ofw cou |
+|11  |C II V I    |09 18 14     |BM CG DE HX JR KQ LZ NV OY TU |uoh jva plj nja |
+|10  |B I IV V    |16 17 22     |AX BM CO DJ EG FU KQ LT NV WY |ezi ghd nud dir |
+|09  |B V IV III  |05 17 06     |AN BF HM IP JR KQ LW OY SU TX |jey znx jov oty |
+|08  |B II I V    |24 26 04     |AY CM DL FT HJ IW KV NQ PZ SU |kib htm sfg cyr |
+|07  |B IV II V   |19 10 20     |BS CN DY GZ HW IT KX MV OQ RU |oec frw cvr utd |
+|06  |B V III II  |01 18 16     |AN BP CO DH FM GZ IS JR KQ TV |gxd xkm rsi nsh |
+|05  |C II III I  |18 19 13     |AB DN ER GV HT IS JU KP LX OQ |clv dkh ods uem |
+|04  |B III IV V  |07 03 23     |AY BK CH DT EV FX GQ IO MR NS |lqe fib lze oyw |
+|03  |C II V IV   |24 16 20     |AR CZ DS EV FI GK HX JY MW PT |pqb hal iwo zqe |
+|02  |B III V I   |21 05 24     |AI BW DG EZ HX JL KN OP QR VY |lzd itd cop mtv |
+|01  |B III V IV  |06 21 19     |AJ BD CW EL FH GN IR KZ PV SU |bun pbx ljd erv |
+---------------------------------------------------------------------------------
