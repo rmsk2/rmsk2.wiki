@@ -36,6 +36,10 @@ This software was written between 2008 and 2016 between by Martin Grap (rmsk2@gm
 
 Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my motivation for developing this software.
 
+# A cautionary note
+
+Even though this should be obvious I want to stress that while the simulators implemented by enigma and rotorvis are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Rotor machine ciphers are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
+
 #Dependencies
 
 On a Debian, Raspbian or Ubuntu systems you have to install the following packages in order to be able to build rmsk and the sample simulators.
