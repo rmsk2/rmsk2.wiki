@@ -44,7 +44,7 @@ optional arguments:
 The `--tlv-server` option allows to specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If it is omitted the following algorithm is used to determine the location of this program:
 
 1. Set the full path of the TLV server to `./tlv_rotorsim`.
-2. If there is an environment variable `TLVSERVER` use its contents as full path to the TLV server binary
+2. If there is an environment variable `TLVSERVER` use its contents as full path to the TLV server binary.
 3. If there is a file `.tlvserverpath` in the users home directory then the contents of this file is used as the full path of the TLV server binary.
 
 This means that if there is a `.tlvserverpath` file and a `TLVSERVER` environment variable the `.tlvserverpath` file takes precedence. The same algorithm is also used by the GUI version of the key sheet generator. If you want to change this behavior you have to modify the function `get_tlv_server_path()` in the Python3 module [tlvobject.py](https://github.com/rmsk2/rmsk2/blob/master/tlvobject.py).
