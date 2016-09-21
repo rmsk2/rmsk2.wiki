@@ -84,7 +84,7 @@ in order to build the programs enigma, rotorvis (and others). This is equivalent
 
 There is currently no analogue for 'make install' and it may not be needed as rotorvis and enigma can be run from the build or dist directories.
 
-The build information is contained in the file called SConstruct. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there are two features that can be configured.
+The build information is contained in the file called SConstruct. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there are several features that can be configured.
 
 The first is where the simulators look for their help files. In SConstruct you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
 
