@@ -20,17 +20,13 @@ Additionally simulators for these rotor machines are implemented by the applicat
 - Schlüsselgerät 39 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/sg39.png))
 - KL7 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/kl7.png))
 
-On top of that a test program (called rmsk) is provided that performs unit tests to verify the accuracy of the implemented simulators.
-
-For your own experiments a small tool called randperm has been implemented which prints a set of (pseudo)random permutations of different types (permutations, involutions, fixed point free permutations) of the standard latin alphabet.
-
 For longer messages or for experiments that require a level of automation or scriptability [generic command line tools](https://github.com/rmsk2/rmsk2/wiki/Command-line) (rotorsim for message processing and rotorstate for generating and saving rotor machine states) for all machines implemented by rotorvis and enigma are part of the package.
 
-A python3 interface to the C++ implementation of all the rotor machines is also provided.
+A Python3 interface to the C++ implementation of all the rotor machines is also provided. This Python3 interface has been used to implement the key sheet generator.
 
 If you want to run your own encrypted communications network with your friends rmsk2 also contains a [key sheet generator](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator) for all simulated machines which allows you to generate text or HTML files that specify random machine settings for a month or a whole year.
 
-Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them.
+Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them. Documentation for the command line simulators and the key sheet generator is provided through this Wiki.
 
 This software was written between 2008 and 2016 between by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
 
@@ -38,9 +34,9 @@ Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my m
 
 # A cautionary note
 
-Even though this should be obvious I want to stress that while the simulators implemented by enigma and rotorvis are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Rotor machine ciphers in general are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
+Even though this should be obvious I want to stress that while the simulators implemented by enigma and rotorvis are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Generally rotor machine ciphers are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
 
-#Dependencies
+# Dependencies
 
 On a Debian, Raspbian or Ubuntu systems you have to install the following packages in order to be able to build rmsk and the sample simulators.
 
@@ -152,7 +148,15 @@ CLI
 random
 ```
 
-Simply use `python3 pytester.py all` to run all unit tests or use any subset of `rmsk, TLV, rotorsim, CLI or random` to run the tests for the specified subprojects.
+Simply use `python3 pytester.py all` to run all unit tests or use any subset of `rmsk, TLV, rotorsim, CLI or random` to run the tests for the specified subprojects. Here a short description what is tested in each case
+
+- rmsk: Verifies that the C++ implementation of the rotor machines is cryptographically accurate.
+- TLV: Tests whether the TLV infrastructure which forms the basis for the Python3 interface functions properly.
+- rotorsim: Tests whether the Python3 interface works as intended.
+- CLI: Tests whether the command line simulator works as intended
+- random: Verifies that generating random permutations and strings through the Python3 interface works.
+
+It has to be noted that it is expected that when executing pytester.py the current working directory is the rmsk2 source directory. If this is not the case some tests will fail. 
 
 ## Distributable files
 
