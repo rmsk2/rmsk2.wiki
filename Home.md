@@ -1,6 +1,6 @@
 #About
 
-This software aims to provide a C++ framework for implementing graphical rotor machine simulators for the Linux operating system. It was implemented using [gtkmm](http://www.gtkmm.org) and has been tested on Debian 7 and 8, Raspbian, Fedora 23 and Ubuntu 14.04 LTS. Cryptographically accurate sample simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program enigma:
+This software aims to provide a C++ framework for implementing graphical rotor machine simulators for the Linux operating system. It was implemented using [gtkmm](http://www.gtkmm.org) and has been tested on Debian 7 and 8, Raspbian, Fedora 23 and Ubuntu 14.04 LTS. Cryptographically accurate sample simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program `enigma`:
 
 - Enigma M4 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_sim.png))
 - Enigma M4 with Schreibmax printer ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_schreibmax.png))
@@ -12,7 +12,7 @@ This software aims to provide a C++ framework for implementing graphical rotor m
 - Railway Enigma
 - Tirpitz Enigma
 
-Additionally simulators for these rotor machines are implemented by the application rotorvis:
+Additionally simulators for these rotor machines are implemented by the application `rotorvis`:
 
 - SIGABA (CSP889 and CSP2900 variants) ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/sigaba.png))
 - Nema ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/nema.png))
@@ -20,7 +20,7 @@ Additionally simulators for these rotor machines are implemented by the applicat
 - Schlüsselgerät 39 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/sg39.png))
 - KL7 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/rotorvis/kl7.png))
 
-For longer messages or for experiments that require a level of automation or scriptability [generic command line tools](https://github.com/rmsk2/rmsk2/wiki/Command-line) (rotorsim for message processing and rotorstate for generating and saving rotor machine states) for all machines implemented by rotorvis and enigma are part of the package.
+For longer messages or for experiments that require a level of automation or scriptability [generic command line tools](https://github.com/rmsk2/rmsk2/wiki/Command-line) (`rotorsim` for message processing and `rotorstate` for generating and saving rotor machine states) for all machines implemented by `rotorvis` and `enigma` are part of the package.
 
 If you want to run your own encrypted communications network with your friends rmsk2 also contains a [key sheet generator](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator) for all simulated machines which allows you to generate text or HTML files that specify random machine settings.
 
@@ -34,7 +34,7 @@ Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my m
 
 # A cautionary note
 
-Even though this should be obvious I want to stress that while the simulators implemented by enigma and rotorvis are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Generally rotor machine ciphers are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
+Even though this should be obvious I want to stress that while the simulators implemented by `enigma` and `rotorvis` are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Generally rotor machine ciphers are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
 
 # Dependencies
 
@@ -74,15 +74,15 @@ Rmsk uses scons (http://www.scons.org/) as its build tool. After installing the 
 
     scons
 
-in order to build the programs enigma, rotorvis (and others). This is equivalent to executing 'make all' if GNU make would have been used as a build tool. The analog of 'make clean' is
+in order to build the programs `enigma`, `rotorvis` (and others). This is equivalent to executing `make all` if GNU make would have been used as a build tool. The analog of 'make clean' is
 
     scons -c
 
-There is currently no analogue for 'make install' and it may not be needed as rotorvis and enigma can be run from the build or dist directories.
+There is currently no analogue for `make install` and it may not be needed as `rotorvis` and `enigma` can be run from the build or dist directories.
 
-The build information is contained in the file called SConstruct. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there are several features that can be configured.
+The build information is contained in the file called `SConstruct`. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there are several features that can be configured.
 
-The first is where the simulators look for their help files. In SConstruct you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
+The first is where the simulators look for their help files. In `SConstruct` you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
 
     # Uncomment and modify the following statement if you want to 
     # put the help files at a fixed path. Default behaviour is to 
@@ -93,19 +93,19 @@ If you uncomment and modify the line
 
     rmsk_defines['RMSK_DOC_PATH'] = quote_path('/usr/share/doc/rmsk2') 
 
-then you can specify a fixed path which is used by the simulators to determine the location of the help files. This is intended if you prefer to install enigma and rotorvis globally for all users as is the standard in the UNIX-world. The default behaviour is to look for a doc/enigma or doc/rotorvis directory in the same directory where the program binary resides. This allows to use the simulators in a fashion that has come to be known as a 'portable application' that requires no installation whatsoever.
+then you can specify a fixed path which is used by the simulators to determine the location of the help files. This is intended if you prefer to install `enigma` and `rotorvis` globally for all users as is the standard in the UNIX-world. The default behaviour is to look for a `doc/enigma` or `doc/rotorvis` directory in the same directory where the program binary resides. This allows to use the simulators in a fashion that has come to be known as a 'portable application' that requires no installation whatsoever.
 
 The second feature deals with the simulated properties of the Schlüsselgerät 39 (SG39) machine. Pictures of the SG39 show that its keyboard has a space key but it remains unknown whether this was used during normal operation or only in combination with a teleprinter.
 
     # Build SG39 with an asymmetric keyboard/printing device using 'Q' as space
     #rmsk_defines['SG39_ASYMMETRIC'] = 'asym'
 
-Comment out the previous line in SConstruct in order to simulate a functional space key when building the SG39 simulator. In this case it is assumed that the letter Q was used as a stand in for the blank character when encrypting a message. Additional build configuration variables:
+Comment out the previous line in `SConstruct` in order to simulate a functional space key when building the SG39 simulator. In this case it is assumed that the letter Q was used as a stand in for the blank character when encrypting a message. Additional build configuration variables:
 
     # Include Enigma variants in rotorvis
     #rmsk_defines['INCLUDE_ENIGMA'] = 'enigma'
 
-Uncomment the previous line in order to include three Enigma variants (M3, M4 and Services) in rotorvis.
+Uncomment the previous line in order to include three Enigma variants (M3, M4 and Services) in `rotorvis`.
 
     # Build Typex with a dual printer
     #rmsk_defines['TYPEX_DUAL_PRINTER'] = 'typexdual'
@@ -118,7 +118,7 @@ Doxygen can be used to extract documentation from rsmk's source code. Simply iss
 
     doxygen
 
-and point your browser to the file doxygen/html/index.html.
+and point your browser to the file `doxygen/html/index.html`.
 
 ## Building a debug version
 
@@ -134,7 +134,7 @@ before rebuilding the project. The same is true when you switch from a debug bui
 
 ## Running unit tests
 
-The python3 program pytester.py can be used to run unit tests. There are tests for several parts of the project which can be run individually but pytester.py can also be used to run all defined unit tests in one go. Calling pytester.py without any parameters outputs the following information:
+The python3 program `pytester.py` can be used to run unit tests. There are tests for several parts of the project which can be run individually but `pytester.py` can also be used to run all defined unit tests in one go. Calling `pytester.py` without any parameters outputs the following information:
 
 ```
 usage: ./unittest all | test1 test2 ...
@@ -156,7 +156,7 @@ Simply use `python3 pytester.py all` to run all unit tests or use any subset of 
 - CLI: Tests whether the command line simulator works as intended
 - random: Verifies that generating random permutations and strings through the Python3 interface works.
 
-It has to be noted that it is expected that when executing pytester.py the current working directory is the rmsk2 source directory. If this is not the case some tests will fail. 
+It has to be noted that it is expected that when executing `pytester.py` the current working directory is the rmsk2 source directory. If this is not the case some tests will fail. 
 
 ## Distributable files
 
@@ -164,7 +164,7 @@ While building the project scons automatically copies the specified output files
 
     scons install
 
-to initiate that step manually. Executing scons -c also clears the dist directory.
+to initiate that step manually. Executing `scons -c` also clears the dist directory.
 
 # The big picture
 
