@@ -38,7 +38,7 @@ Even though this should be obvious I want to stress that while the simulators im
 
 # Dependencies
 
-On a Debian, Raspbian or Ubuntu systems you have to install the following packages in order to be able to build rmsk and the sample simulators.
+On a clean Debian, Raspbian or Ubuntu installation you have to additionally install the following packages in order to be able to build rmsk and the sample simulators.
 
     apt-get install scons    
     apt-get install libgtkmm-3.0-dev    
