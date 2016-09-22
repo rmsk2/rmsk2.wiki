@@ -50,7 +50,7 @@ On a clean Debian, Raspbian or Ubuntu installation you have to additionally inst
 
 # Directory layout
 
-Rmsk's source code is contained in a directory which is structured as follows:
+Rmsk2's source code is contained in a directory which is structured as follows:
 
     ---./                       Source code 
        +---doc                  Directory where documentation is created and 
@@ -70,7 +70,7 @@ Rmsk's source code is contained in a directory which is structured as follows:
 
 ## Building Enigma and rotorvis
 
-Rmsk uses scons (http://www.scons.org/) as its build tool. After installing the dependencies as mentioned above, you have to change into the source code directory of rmsk and simply type
+Rmsk2 uses scons (http://www.scons.org/) as its build tool. After installing the dependencies as mentioned above, you have to change into the source code directory of rmsk and simply type
 
     scons
 
@@ -114,7 +114,7 @@ Uncomment the previous line to build the graphical Typex simulator with a dual p
 
 ## Extracting documentation from source code
 
-Doxygen can be used to extract documentation from rsmk's source code. Simply issue the command
+Doxygen can be used to extract documentation from rsmk2's source code. Simply issue the command
 
     doxygen
 
@@ -122,7 +122,7 @@ and point your browser to the file `doxygen/html/index.html`.
 
 ## Building a debug version
 
-In order to build a debug version of rmsk use the following command:
+In order to build a debug version of rmsk2 use the following command:
 
     scons debug=1
 
@@ -168,11 +168,11 @@ to initiate that step manually. Executing `scons -c` also clears the dist direct
 
 # The big picture
 
-The source of rmsk is organized in four subsystems: crypto, GUI, application and TLV. The crypto subsystem contains the "naked" simulators and cryptographic primitives that are needed to implement them. Here all of the cryptography is happening.
+The source of rmsk2 is organized in four subsystems: crypto, GUI, application and TLV. The crypto subsystem contains the "naked" simulators and cryptographic primitives that are needed to implement them. Here all of the cryptography is happening.
 
 On top of that sits the GUI subsystem. This system implements the visualization of the rotor machines. I.e. it deals mostly with drawing all the elements like the keyboard, the lamp board, the rotor windows and so on.
 
-We also have the application subsystem that implements all the functionality that is needed to embed the GUI simulator in a full fledged gtkmm (http://www.gtkmm.org) application. It provides the user interface that allows the user to configure the underlying rotor machines, saving and restoring the state of the simlator and so on.
+We also have the application subsystem that implements all the functionality that is needed to embed the GUI simulator in a full fledged gtkmm (http://www.gtkmm.org) application. It provides the user interface that allows the user to configure the underlying rotor machines, saving and restoring the state of the simulator and so on.
 
 Finally there is the TLV subsystem which provides a simple remote procedure call facility which is used to implement a python3 interface for part of the functionality contained in the crypto subsystem.
 
