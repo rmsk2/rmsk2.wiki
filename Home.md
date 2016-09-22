@@ -148,7 +148,7 @@ CLI
 random
 ```
 
-Simply use `python3 pytester.py all` to run all unit tests or use any subset of `rmsk, TLV, rotorsim, CLI or random` to run the tests for the specified subprojects. Here a short description what is tested in each case
+Simply use `python3 pytester.py all` to run all unit tests or use any subset of `rmsk, TLV, rotorsim, CLI or random` to run the tests for the specified subprojects. Here a short description of what is tested in each case
 
 - rmsk: Verifies that the C++ implementation of the rotor machines is cryptographically accurate.
 - TLV: Tests whether the TLV infrastructure which forms the basis for the Python3 interface functions properly.
