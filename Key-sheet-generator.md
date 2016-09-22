@@ -4,7 +4,7 @@ Here a screenshot of the key sheet generator as it used to create a key sheet fo
 
 ![Screenshot of key sheet generator](https://github.com/rmsk2/rmsk2/wiki/keygen.png)
 
-The generator allows to create sheets in HTML or text format. As an example the key list for a Services Enigma in text format can be found [here](https://github.com/rmsk2/rmsk2/wiki/1942_4.txt) and another for a KL7 [here](https://github.com/rmsk2/rmsk2/wiki/1962_7.txt). I have not figured out yet how to make GitHub show linked HTML files as HTML and not text, so we have to do without an HTML example for now.
+The generator allows to create sheets in HTML or text format. As an example the key list for a Services Enigma in text format can be found [here](https://github.com/rmsk2/rmsk2/wiki/1942_4.txt) and another for a KL7 [here](https://github.com/rmsk2/rmsk2/wiki/1962_7.txt). I have not figured out yet how to make the GitHub Wiki show linked HTML files as HTML and not text, so we have to do without an HTML example for now.
 
 In addition to create the key sheets, which are ultimately intended to  be used by a human operator of a simulated machine, the key sheet generator is also able to save the randomly generated machine states, from which the sheet contents was derived, as files which can be easily loaded by either `enigma`, `rotorvis` or `rotorsim`. To do that, the "Save state files" checkbox has to be checked.
 
@@ -14,7 +14,7 @@ In order to start the GUI key sheet generator type:
 
 # The command line version
 
-There is also a command line version of the key sheet generator which can be executed by issuing the command `python3 keysheetgen.py`. By specifiying the option `--help` or `-h` you can retrieve the following usage information:
+There is also a command line version of the key sheet generator which is implemented in the Python3 module  `keysheetgen.py`. By executing `python3 keysheetgen.py -h` you can retrieve the following usage information:
 
 ```
 usage: keysheetgen.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
@@ -45,12 +45,16 @@ optional arguments:
                         Path to TLV server binary
 ```
 
+As an example, in order to print a KL7 key sheet for January 1957 in text format to the console for use in a key named 'Key Nr. 455' that is top secret you would issue the command:
+
+    python3 keysheetgen.py KL7 -y 1957 -m 1 -n "Key Nr. 455" -c "TOP SECRET"
+
 # How to find the TLV server
 
-The `--tlv-server` option allows to specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If the option is omitted the following algorithm is used to determine the location of the TLV server:
+In the command line version of the key sheet generator the `--tlv-server` option allows you to explicitly specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If this option is omitted the following algorithm is used to determine the location of the TLV server:
 
-1. Use `./tlv_rotorsim` as full path to the TLV server.
+1. Set `./tlv_rotorsim` as full path to the TLV server.
 2. If there is an environment variable `TLVSERVER` use its contents as full path of the TLV server binary.
 3. If there is a file `.tlvserverpath` in the users home directory then the contents of this file is used as the full path of the TLV server binary.
 
-This means that if there is a `.tlvserverpath` file and a `TLVSERVER` environment variable the `.tlvserverpath` file takes precedence. The same algorithm is also used by the GUI version of the key sheet generator. If you want to change this behavior you have to modify the function `get_tlv_server_path()` in the Python3 module [tlvobject.py](https://github.com/rmsk2/rmsk2/blob/master/tlvobject.py).
+This means that if there is a `.tlvserverpath` file and a `TLVSERVER` environment variable then the `.tlvserverpath` file takes precedence. The same algorithm is also used by the GUI version of the key sheet generator. If you want to change this behavior you have to modify the function `get_tlv_server_path()` in the Python3 module [tlvobject.py](https://github.com/rmsk2/rmsk2/blob/master/tlvobject.py).
