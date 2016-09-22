@@ -269,7 +269,7 @@ For any rotor machine its settings (including the current position of its rotors
 
 The parameter `-n` can be used to step the machine a given number of times and return the permutations reached at the corresponding rotor positions. If `-n 1` is used the current permutation is printed without stepping the rotors. For any parameter value n > 1 the machine is stepped n-1 times and n permutations are printed.
 
-## Providing input to `rotorsim`
+## Providing input to rotorsim
 ### Space characters 
 The Typex, KL7 and SIGABA machines interpret some input characters during an encryption operation as a space (Typex: X, SIGABA/KL7: Z). `rotorsim` therefore allows to use the space character in input data for these machines when doing encryptions but this in turn means that X in case of the Typex and Z in case of the American machines is ignored in input data. When doing decryptions all characters from the range A-Z are allowed as input.
 
