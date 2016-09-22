@@ -82,7 +82,7 @@ There is currently no analogue for `make install` and it may not be needed as `r
 
 The build information is contained in the file called `SConstruct`. It describes the targets and their dependencies. Additionally it allows to configure the build process. Currently there are several features that can be configured.
 
-The first is where the simulators look for their help files. In `SConstruct` you find the following section enclosed in the comment lines '# -— Build configuration variables -—'
+The first is where the simulators look for their help files. In `SConstruct` you find the following section enclosed in the comment lines `# -— Build configuration variables -—`
 
     # Uncomment and modify the following statement if you want to 
     # put the help files at a fixed path. Default behaviour is to 
