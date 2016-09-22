@@ -22,7 +22,7 @@ Additionally simulators for these rotor machines are implemented by the applicat
 
 For longer messages or for experiments that require a level of automation or scriptability [generic command line tools](https://github.com/rmsk2/rmsk2/wiki/Command-line) (rotorsim for message processing and rotorstate for generating and saving rotor machine states) for all machines implemented by rotorvis and enigma are part of the package.
 
-If you want to run your own encrypted communications network with your friends rmsk2 also contains a [key sheet generator](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator) for all simulated machines which allows you to generate text or HTML files that specify random machine settings for a month or a whole year.
+If you want to run your own encrypted communications network with your friends rmsk2 also contains a [key sheet generator](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator) for all simulated machines which allows you to generate text or HTML files that specify random machine settings.
 
 A Python3 interface to the C++ implementation of all the rotor machines is also provided. This Python3 interface has been used to implement the key sheet generator.
 
