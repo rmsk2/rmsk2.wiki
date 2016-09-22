@@ -53,7 +53,7 @@ As an example, in order to print a KL7 key sheet for January 1957 in text format
 
 In the command line version of the key sheet generator the `--tlv-server` option allows you to explicitly specify the full path to the binary of the program `tlv_rotorsim`, which contains the C++ part of the rmsk2 Python3 interface (the so called TLV server). If this option is omitted the following algorithm is used to determine the location of the TLV server:
 
-1. Set `./tlv_rotorsim` as full path to the TLV server.
+1. Set `./tlv_rotorsim` as full path of the TLV server.
 2. If there is an environment variable `TLVSERVER` use its contents as full path of the TLV server binary.
 3. If there is a file `.tlvserverpath` in the users home directory then the contents of this file is used as the full path of the TLV server binary.
 
