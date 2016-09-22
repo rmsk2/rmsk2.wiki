@@ -156,7 +156,7 @@ Simply use `python3 pytester.py all` to run all unit tests or use any subset of 
 - CLI: Tests whether the command line simulator works as intended
 - random: Verifies that generating random permutations and strings through the Python3 interface works.
 
-It has to be noted that it is expected that when executing `pytester.py` the current working directory is the rmsk2 source directory. If this is not the case some tests will fail. 
+It has to be noted that when executing `pytester.py` the rmsk2 source directory has to be the current working directory. If this is not the case some tests will fail. 
 
 ## Distributable files
 
