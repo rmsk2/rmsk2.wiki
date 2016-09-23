@@ -158,13 +158,17 @@ Simply use `python3 pytester.py all` to run all unit tests or use any subset of 
 
 It has to be noted that when executing `pytester.py` the rmsk2 source directory has to be the current working directory. If this is not the case some tests will fail. 
 
-## Distributable files
+## Distributing and installing rmsk2
 
-While building the project scons automatically copies the specified output files into the dist subdirectory from where they can be tar'ed and gzip'ed in order to create a binary distributable. Use
+While building the project scons automatically copies the specified output files into the `dist` subdirectory from where they can be tar'ed and gzip'ed in order to create a binary distributable. Use
 
     scons install
 
-to initiate that step manually. Executing `scons -c` also clears the dist directory.
+to initiate that step manually. Executing `scons -c` also clears the `dist` directory.
+
+The easiest way to "install" rmsk2's C++ programs (i.e. `enigma`, `rotorvis`, `rotorsim` and `rotorstate`) is to unpack the above mentioned archive into a directory of your choice and call the programs from there (see [here](https://github.com/rmsk2/rmsk2/wiki/About-the-Python3-interface#a-note-about-installation) for installation of the Python3 modules). If you do that then the other users on your system are unable to use rmsk2, which may or may not be a problem.
+
+In order to install rmsk2's C++ programs system wide you have copy them to a directory that is in the user's `PATH`. Additionally you should copy the `doc` directory to an appropriate location like `/usr/share/doc/rmsk2` and build rmsk2 with a fixed documentation path (see [here](https://github.com/rmsk2/rmsk2/wiki#building-enigma-and-rotorvis)).
 
 # The big picture
 
