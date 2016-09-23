@@ -22,4 +22,6 @@ If you feel that you have to install the modules in such a way that they are usa
     rotorsim.py  
     tlvobject.py
     
-somewhere into your system wide module path (where they would clutter up that directory). Additionally the `keygen.py` (with an added shebang) program could go into a directory that is in your user's `PATH`. You also would have to [change](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator#how-to-find-the-tlv-server) the `tlvobject.py` module in order to enable the Python3 interface to find the TLV server.
+somewhere into your system wide module path (where they would clutter up that directory). Additionally the `keygen.py` program (do not forget to add an appropriate shebang, execute permissions and maybe remove the `.py` ending) could go into a directory that is in your user's `PATH`. You also would have to [change](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator#how-to-find-the-tlv-server) the `tlvobject.py` module in order to enable the Python3 interface to find the TLV server. 
+
+Additionally you could create a symbolic link from a directory in the user's `PATH` to the `keysheetgen.py` module in order (again don't forget to add a shebang and the necessary file permissions to keysheetgen.py) to allow your users to execute the command line version of the key sheet generator in the usual way. 
