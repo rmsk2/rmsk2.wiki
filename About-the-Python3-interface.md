@@ -8,7 +8,7 @@ I am currently in the process of devising a strategy of how to make installation
 
 ## The easy solution
 
-In the meantime the easiest way to make use of the Python3 interface is to change into the rmsk2 source directory or the `dist` directory and start an interactive session or the `keygen.py` and `keysheetgen.py` programs from this directory.
+In the meantime the easiest way to make use of the Python3 interface is to use your favorite terminal application change into the rmsk2 source directory or the `dist` directory and start an interactive session or the `keygen.py` and `keysheetgen.py` programs from this directory.
 
 ## System wide installation
 
