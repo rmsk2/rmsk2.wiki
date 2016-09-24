@@ -59,9 +59,12 @@ Rmsk2's source code is contained in a directory which is structured as follows:
        |    +---rotorvis        Mallard help files for rotorvis       
        +---doxygen              Directory for documentation extracted by Doxygen
        |    +---html            Source code documentation in HTML format as  
-       |                        extracted by Doxygen           
+       |                        extracted by Doxygen 
+       +---pyrmsk2              Directory where the modules making up the Python3
+       |                        interface are created and maintained          
        +---dist                 Directory which contains a usable binary  
             |                   distribution of enigma and rotorvis
+            +---pyrmsk2         Modules making up the Python3 interface
             +---doc             Documentation intended for distribution 
                  +---enigma     Mallard help files for enigma simulator
                  +---rotorvis   Mallard help files for rotorvis       
@@ -118,7 +121,10 @@ Doxygen can be used to extract documentation from rsmk2's source code. Simply is
 
     doxygen
 
-and point your browser to the file `doxygen/html/index.html`.
+and point your browser to the file `doxygen/html/index.html`. It is recommended to execute Doxygen on
+a clean source directory, i.e. after `scons -c` has been executed. Otherwise Doxygen includes the documentation
+for some Python3 modules twice. Once for the `.py` files in the `pyrmsk2` directory and once for the files in
+the `dist/pyrmsk2` folder. 
 
 ## Building a debug version
 
@@ -166,7 +172,7 @@ While building the project scons automatically copies the specified output files
 
 to initiate that step manually. Executing `scons -c` also clears the `dist` directory.
 
-The easiest way to "install" rmsk2's C++ programs (i.e. `enigma`, `rotorvis`, `rotorsim`, `rotorstate` and `tlv_rotorsim`) is to unpack the above mentioned archive into a directory of your choice and call the programs from there (see [here](https://github.com/rmsk2/rmsk2/wiki/About-the-Python3-interface#a-note-about-installation) for installation of the Python3 modules). If you do that then the other users on your system are unable to use rmsk2, which may or may not be a problem.
+The easiest way to "install" rmsk2's C++ programs (i.e. `enigma`, `rotorvis`, `rotorsim`, `rotorstate` and `tlv_rotorsim`) is to unpack the above mentioned archive into a directory of your choice and call the programs from there (see [here](https://github.com/rmsk2/rmsk2/wiki/About-the-Python3-interface#a-note-about-installation) for installation of the Python3 modules). If you do that then the other users on your system are probably unable to use rmsk2, which may or may not be a problem.
 
 In order to install rmsk2's C++ programs system wide you have copy them to a directory that is in the user's `PATH`. Additionally you should copy the `doc` directory to an appropriate location like `/usr/share/doc/rmsk2` and build rmsk2 with a fixed documentation path (see [here](https://github.com/rmsk2/rmsk2/wiki#building-enigma-and-rotorvis)).
 
