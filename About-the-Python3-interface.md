@@ -14,4 +14,4 @@ If you feel that you have to install the modules in such a way that they are usa
 
 Additionally the `keygen.py` and `keygencli.py` programs (do not forget to add an appropriate shebang, execute permissions and maybe remove the `.py` ending) could go into a directory that is in your user's `PATH`. 
 
-You also would have to [change](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator#how-to-find-the-tlv-server) the `tlvobject.py` module in order to enable the Python3 interface to find the TLV server. 
+You also would have to [change](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator#how-to-find-the-tlv-server) the `tlvobject.py` module in order to enable the Python3 interface to find the TLV server. If the C++ program implementing the TLV server (i.e. `tlv_rotorsim`) is in your user's `PATH` then the easiest way to achieve this would be to change the variable SERVER_BINARY from ./tlv_rotorsim to tlv_rotorsim.
