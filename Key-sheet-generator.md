@@ -16,7 +16,7 @@ while in the rmsk2 source or `dist` directory.
 
 # The command line version
 
-There is also a command line version of the key sheet generator which is implemented in the Python3 module  `keysheetgen.py`. By executing `python3 keysheetgen.py -h` (again while being in the rmsk2 source or `dist` directory) you can retrieve the following usage information:
+There is also a command line version of the key sheet generator which is implemented in the Python3 module  `keygencli.py`. By executing `python3 keygencli.py -h` (again while being in the rmsk2 source or `dist` directory) you can retrieve the following usage information:
 
 ```
 usage: keysheetgen.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
@@ -49,7 +49,7 @@ optional arguments:
 
 As an example, in order to print a KL7 key sheet for January 1957 in text format to the console for use in a key named 'Key Nr. 455' that is top secret you would issue the command:
 
-    python3 keysheetgen.py KL7 -y 1957 -m 1 -n "Key Nr. 455" -c "TOP SECRET"
+    python3 keygencli.py KL7 -y 1957 -m 1 -n "Key Nr. 455" -c "TOP SECRET"
 
 # How to find the TLV server
 
