@@ -83,7 +83,7 @@ The Python3 interface is reasonably well documented. Documentation can be extrac
 
 ## The easy solution
 
-The easiest way to make use of the Python3 interface is to use your favorite terminal application change into the rmsk2 source directory or the `dist` directory and start an interactive session or the `keygen.py` and `keygencli.py` programs from this directory.
+The easiest way to make use of the Python3 interface is to start your favorite terminal application change into the rmsk2 source directory or the `dist` directory and start an interactive session or the `keygen.py` and `keygencli.py` programs from this directory.
 
 ## System wide installation
 
