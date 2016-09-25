@@ -38,7 +38,7 @@ Documentation of the keywords used in this dictionary can be found [here](https:
     'vntnh'
     >>> 
 
-Now on to actually doing en- and decryptions. As the Typex had a letters and a figures mode and both modes are supported by rmsk2 the following example shows how to use them. Assume you want to encrypt the text `please send more supplies. we need about 350 pairs of socks.` The character `>` is used to switch into figures mode und the letter `<` switches back to letters mode. The text to encrypt therefore has to look as follows: `please send more supplies>.< we need about >350< pairs of socks>.<`. When encrypting this results in something like that:
+Now on to actually doing en- and decryptions. As the Typex had a letters and a figures mode and both modes are supported by rmsk2 the following example shows how to use them. Assume you want to encrypt the text `please send more supplies. we need about 350 pairs of socks.` The character `>` is used to switch into figures mode und the letter `<` switches back to letters mode. The text to encrypt therefore has to look as follows: `please send more supplies>.< we need about >350< pairs of socks>.<`. Encrypting this text results in something similar to that:
 
     >>> plaintext = 'please send more supplies>.< we need about >350< pairs of socks>.<'
     >>> ciphertext = typex_tlv.encrypt(plaintext)
