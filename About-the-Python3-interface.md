@@ -1,6 +1,81 @@
 # Using the Python3 interface
 
-Here I will add some examples for using the Python3 interface.
+As the most basic example I will give a step by step description about how to en/decrypt messages with a Typex machine in an interactive Python3 session. At first you obviously have to start the Python3 interpreter and import the `pyrmsk2.rotorsim` module.
+
+    Python 3.4.2 (default, Oct  8 2014, 10:45:20) 
+    [GCC 4.9.1] on linux
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import pyrmsk2.rotorsim as rotorsim
+    >>> 
+
+After that you have to start the so called TLV server which allows Python3 to use the C++ rotor machine implementations.
+
+    >>> tlv_server = rotorsim.tlvobject.TlvServer()
+    >>> tlv_server.start()
+    >>> 
+
+After that a file looking a lot like this `sock_tlvstream369e458dda` has been created in your home directory. It is the file system representation of the UNIX domain socket that is used for exchanging messages with between Python3 and the C++ world. If you end the interactive session without calling `tlv_server.stop()` this file is not deleted and you have to remove it manually. After that you can create a Typex TLV object.
+
+    >>> typex_tlv_state = rotorsim.TypexState.get_default_state()
+    >>> typex_tlv = typex_tlv_state.as_rotor_machine(tlv_server)
+    >>> 
+    >>> tlv_server.list_objects()
+    ['rotorproxy:0']
+
+The first statement creates an object that represents the state of a Typex machine. The second then uses this state to instantiate a Typex object on the C++ side. This instance is denoted by the symbolic name `'rotorproxy:0'` as can be seen when querying the TLV server about the objects it knows. The current machine configuration of this object can be retrieved by calling the `get_config()` method.
+
+    >>> typex_tlv.get_config()
+    {'reflector': 'arbycudheqfsglixjpknmotwvz', 'rotors': 'aNbNcRdNeN', 'rings': 'aaaaa'}
+    >>> typex_tlv.get_rotor_positions()
+    'aaaaa'
+
+Documentation of the keywords used in this dictionary can be found [here](https://github.com/rmsk2/rmsk2/wiki/Command-line#configuration-information). As the default state does not seem to look terribly random you can use the `randomize_state()` method to instruct the Typex object to randomize itself.
+
+    >>> typex_tlv.randomize_state()
+    >>> typex_tlv.get_config()
+    {'reflector': 'aobkcrdvexfygzhnimjplwqtsu', 'rotors': 'dReNaNgNbN', 'rings': 'zhbph'}
+    >>> typex_tlv.get_rotor_positions()
+    'vntnh'
+    >>> 
+
+Now on to actually doing en- and decryptions. As the Typex had a letters and figures mode and both modes are supported by rmsk2 the following example shows how to use them. Assume you want to encrypt the text `please send more supplies. we need about 350 pairs of socks.` The character `>` is used to switch into figures mode und the letter `<` switches back to letters mode. The text to encrypt therefore has to look as follows: `please send more supplies>.< we need about >350< pairs of socks>.<`. When encrypting this results in something like that:
+
+    >>> plaintext = 'please send more supplies>.< we need about >350< pairs of socks>.<'
+    >>> ciphertext = typex_tlv.encrypt(plaintext)
+    >>> ciphertext
+    'fpmdqubjzlwojrflzjahhxltpakfzvalpbqxovdpelllwussynogfbommflyldokfm'
+
+The ciphertext can also be grouped nicely:
+
+    >>> grouped_text = typex_tlv.group_text(ciphertext, True)
+    >>> print(grouped_text)
+    FPMDQ UBJZL WOJRF LZJAH HXLTP AKFZV ALPBQ XOVDP ELLLW USSYN
+    OGFBO MMFLY LDOKF M
+    >>> 
+
+The second boolean parameter of the `group_text()` method instructs the method to format the text in uppercase. Now let's reset the rotor positions to `'vntnh'` and decrypt the ciphertext.
+
+    >>> typex_tlv.set_rotor_positions('vntnh')
+    >>> typex_tlv.decrypt(grouped_text)
+    'please send more supplies. we need about 350 pairs of socks.'
+    >>> 
+
+Please take note that rmsk2 ignores all characters that are not in the input alphabet of the underlying machine (depending on its current state (encrypt/decrypt/letters/figures)). I.e. the blanks between the groups have been ignored by the underlying rotor machine. Finally we clean our stuff up:
+
+    >>> typex_tlv.delete()
+    >>> tlv_server.list_objects()
+    []
+    >>> tlv_server.stop()
+    >>> 
+
+One final tip with respect to the cleaning up. Both the `TlvServer` and the `RotorMachine` class offer `__enter__()`  and `__exit__()` methods which allow objects of these classes to interoperate with the `with` operator. Therefore this code 
+  
+    >>> machine_state = rotorsim.SG39State.get_default_state()
+    >>> with rotorsim.tlvobject.TlvServer() as tlv_server, \
+             rotorsim.RotorMachine(machine_state.render_state(), tlv_server.address) as machine
+             ...
+
+does create a `TlvServer` object, starts the TLV server, creates a `RotorMachine` object, uses it and in the end calls `delete()` on the `RotorMachine` object and stops the TLV server in a convenient and safe fashion. This should also ensure that UNIX domain socket files are never left behind even in case of errors and exceptions.
 
 # A note about installation
 
