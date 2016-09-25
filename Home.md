@@ -24,7 +24,7 @@ For longer messages or for experiments that require a level of automation or scr
 
 If you want to run your own encrypted communications network with your friends rmsk2 also contains a [key sheet generator](https://github.com/rmsk2/rmsk2/wiki/Key-sheet-generator) for all simulated machines which allows you to generate text or HTML files that specify random machine settings.
 
-A Python3 interface to the C++ implementation of all the rotor machines is also provided. This Python3 interface has been used to implement the key sheet generator.
+A [Python3 interface](https://github.com/rmsk2/rmsk2/wiki/About-the-Python3-interface#using-the-python3-interface) to the C++ implementation of all the rotor machines is also provided. This Python3 interface has been used to implement the key sheet generator.
 
 Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them. Documentation for the command line simulators and the key sheet generator is provided through this Wiki.
 
