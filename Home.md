@@ -34,7 +34,7 @@ Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my m
 
 # A cautionary note
 
-Even though this should be obvious I want to stress that while the simulators implemented by `enigma` and `rotorvis` are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Generally rotor machine ciphers are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
+Even though this should be obvious I want to stress that while the simulators implemented by rmsk2 are cryptographically as accurate as possible with respect to the real machines they are purely intended for research or entertainment (well, if stuff like that entertains you). Generally rotor machine ciphers are even today by no means trivial to break but if you need strong cryptographic security look somewhere else.
 
 # Dependencies
 
