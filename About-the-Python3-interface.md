@@ -77,6 +77,8 @@ One final tip with respect to the cleaning up. Both the `TlvServer` and the `Rot
 
 does create a `TlvServer` object, starts the TLV server, creates a `RotorMachine` object, uses it and in the end calls `delete()` on the `RotorMachine` object and stops the TLV server in a convenient and safe fashion. This should also ensure that UNIX domain socket files are never left behind even in case of errors and exceptions.
 
+The Python3 interface is reasonably well documented. Documentation can be extracted from source code through Doxygen.
+
 # A note about installation
 
 ## The easy solution
