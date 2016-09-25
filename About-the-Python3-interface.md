@@ -22,7 +22,7 @@ After that a file looking a lot like this `sock_tlvstream369e458dda` has been cr
     >>> tlv_server.list_objects()
     ['rotorproxy:0']
 
-The first statement creates an object that represents the state of a Typex machine. The second then uses this state to instantiate a Typex object on the C++ side. This instance is denoted by the symbolic name `'rotorproxy:0'` as can be seen when querying the TLV server about the objects it knows. The current machine configuration of this object can be retrieved by calling the `get_config()` method.
+The first statement creates an object that represents the state of a Typex machine. The second then uses this state to instantiate a Typex object on the C++ side. This instance is denoted by the symbolic name `'rotorproxy:0'` as can be seen when querying the TLV server about the objects it knows. The object named `typex_tlv` represents the Typex on the Python3 side and is of type `RotorMachine`. The current machine configuration of this object can be retrieved by calling the `get_config()` method.
 
     >>> typex_tlv.get_config()
     {'reflector': 'arbycudheqfsglixjpknmotwvz', 'rotors': 'aNbNcRdNeN', 'rings': 'aaaaa'}
