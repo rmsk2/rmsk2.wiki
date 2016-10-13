@@ -169,7 +169,9 @@ The position of the visible rotors optionally specified by `-p` has to consist o
 `rotorstate` allows to generate random machine states either by using the `--random` or the `--randparm` command line options. The `--randparm` option allows to influence the randomization process through a parameter which is passed down to the appropriate piece of software that implements state randomization for the chosen machine type. The `--random` option uses a default parameter for that purpose. `rotorstate` also prints information about supported randomization parameters when a valid machine type is given as the first command line parameter and additionally the `-h` option is used. In case of the SIGABA the following text is added to the help message:
 
 ```  
-Allowed randomizer parameters: csp2900 csp889 
+Allowed randomizer parameters: 
+csp2900: Force CSP2900
+csp889: Force CSP889
 ```
 Currently the M3 Enigma, Services Enigma, SIGABA, SG39 and Nema support randomization parameters.
 
