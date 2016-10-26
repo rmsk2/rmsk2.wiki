@@ -198,7 +198,7 @@ The Nema was issued with different sets of wired rotors and notch rings dependin
 ### SG39
 The SG39 simulator supports primarily three randomizer parameters `one`, `two` and `three` each of which implements a stepping motion that was impossible on an Enigma. The name of each parameter describes which rotor is the fast rotor in the stepping motion, i.e. which rotor moves each time a character is processed. The default when simply using `--random` is to randomly choose one of these three parameters. 
 
-Additionally the SG39 simulator also provides three Enigma style stepping motions, where the relevant rotors have either 5, 7 or 9 notches. Correspondingly `enigma5`, `enigma7` and `enigma9` can also be used as randomization parameters.
+Additionally the SG39 simulator also allows state randomization that results in an Enigma style stepping motion, where the relevant rotors have either 5, 7 or 9 notches. Correspondingly `enigma5`, `enigma7` and `enigma9` can also be used as randomization parameters.
 
 # rotorsim
 
