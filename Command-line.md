@@ -196,7 +196,9 @@ The were two SIGABA variants: The original CSP889 and the improved CSP2900. Cons
 The Nema was issued with different sets of wired rotors and notch rings depending on the intended purpose of the machine. Some were used for training and some were kept under wraps and would only be issued in case of a war. Therefore there are the randomization parameters `training` and `war` which make sure that the rotor/notch ring sets of the corresponding variants are used. `--random` always generates random settings for the war model.
 
 ### SG39
-The SG39 simulator supports three randomizer parameters `one`, `two` and `three`. These describe which rotor is the fast rotor, i.e. moves each time a character is processed. The default when simply using `--random` is to randomly choose one of the three moving rotors to be the fast one.  
+The SG39 simulator supports primarily three randomizer parameters `one`, `two` and `three` each of which implements a stepping motion that was impossible on an Enigma. The name of each parameter describes which rotor is the fast rotor in the stepping motion, i.e. which rotor moves each time a character is processed. The default when simply using `--random` is to randomly choose one of these three parameters. 
+
+Additionally the SG39 simulator also provides three Enigma style stepping motions, where the relevant rotors have either 5, 7 or 9 notches. Correspondingly `enigma5`, `enigma7` and `enigma9` can also be used as randomization parameters.
 
 # rotorsim
 
