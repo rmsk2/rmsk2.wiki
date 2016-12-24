@@ -44,7 +44,8 @@ On a clean Debian, Raspbian or Ubuntu installation you have to additionally inst
     apt-get install libgtkmm-3.0-dev    
     apt-get install libboost-dev    
     apt-get install libboost-system-dev    
-    apt-get install libboost-program-options-dev    
+    apt-get install libboost-program-options-dev
+    apt-get install libboost-regex-dev    
     apt-get install doxygen    
     apt-get install yelp (Raspbian only)
 
