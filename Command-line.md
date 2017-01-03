@@ -173,7 +173,7 @@ Allowed randomizer parameters:
 csp2900: Force CSP2900
 csp889: Force CSP889
 ```
-Currently the M3 Enigma, Services Enigma, SIGABA, SG39 and Nema support randomization parameters.
+Currently the M3 Enigma, Services Enigma, SIGABA, SG39, Nema and Typex support randomization parameters.
 
 ### Services Enigma
 These machine type offers the randomization parameters `uhr`, `nouhr`, `uhronly`, `basic`, `ukwdonly` and `fancy`. 
@@ -194,6 +194,9 @@ The were two SIGABA variants: The original CSP889 and the improved CSP2900. Cons
 
 ### Nema
 The Nema was issued with different sets of wired rotors and notch rings depending on the intended purpose of the machine. Some were used for training and some were kept under wraps and would only be issued in case of a war. Therefore there are the randomization parameters `training` and `war` which make sure that the rotor/notch ring sets of the corresponding variants are used. `--random` always generates random settings for the war model.
+
+### Typex
+The Typex was used with several rotor sets during its lifetime, where the number of rotors in these sets could be as large as 240. `rotorsim`, `rotorvis` and `rotorsate` currently allow to use two rotor sets called SP02390 (the default set) and Y269. Therefore the randomizer parameters `sp02390` and `y269` are supported which force the generated state to make use the corresponding rotor set. If `--random` is specified a machine state using the default set is generated. It has to be noted that the `--rotorset` parameter expects the value `defaultset` when the rotor set SP02390 is to be used and the value `Y269` for the alternative rotor set. I.e. both of these values differ from the corresponding randomizer parameters.
 
 ### SG39
 The SG39 simulator supports primarily three randomizer parameters `one`, `two` and `three` each of which implements a stepping motion that was impossible on an Enigma. The name of each parameter describes which rotor is the fast rotor in the stepping motion, i.e. which rotor moves each time a character is processed. The default when simply using `--random` is to randomly choose one of these three parameters. 
