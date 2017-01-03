@@ -28,7 +28,7 @@ A [Python3 interface](https://github.com/rmsk2/rmsk2/wiki/About-the-Python3-inte
 
 Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them. Documentation for the command line simulators and the key sheet generator is provided through this Wiki.
 
-This software was written between 2008 and 2016 by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
+This software was written between 2008 and 2017 by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
 
 Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my motivation for developing this software.
 
