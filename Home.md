@@ -1,6 +1,6 @@
 #About
 
-This software aims to provide a C++ framework for implementing graphical rotor machine simulators for the Linux operating system. It was implemented using [gtkmm](http://www.gtkmm.org) and has been tested on Debian 7 and 8, Raspbian, Fedora 23 and Ubuntu 14.04 LTS. Cryptographically accurate simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program `enigma`:
+This software aims to provide a C++ framework for implementing graphical rotor machine simulators for the Linux operating system. It was implemented using [gtkmm](http://www.gtkmm.org) and has been tested on Debian 7 and 8, Raspbian, Fedora 23, Fedora 25 and Ubuntu 14.04 LTS. Cryptographically accurate simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program `enigma`:
 
 - Enigma M4 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_sim.png))
 - Enigma M4 with Schreibmax printer ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_schreibmax.png))
