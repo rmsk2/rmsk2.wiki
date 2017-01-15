@@ -4,6 +4,6 @@ Fedora 25 changes the default mechanism it uses to display windows to the user f
 2. When opening the log window it is not automatically placed to the right of the main window.
 3. Starting with the second time warnings are written into the terminal window from which `enigma` was started when the "UKW Dora wiring ..." dialog is opened and closed several times.
 
-All these problems do not occur when `enigma` or `rotorvis` are run in an X11 session under Fedora 25 (i.e. using the "Gnome under Xorg" option when logging in).
+All these problems do not occur when `enigma` or `rotorvis` are run in an X11 session under Fedora 25 (i.e. using the "Gnome on Xorg" option when logging in).
 
 
