@@ -16,8 +16,9 @@ After that you have to start the so called TLV server which allows Python3 to us
 
 After that a file looking a lot like this `sock_tlvstream369e458dda` has been created in your home directory. It is the file system representation of the UNIX domain socket that is used for exchanging messages with between Python3 and the C++ world. If you end the interactive session without calling `tlv_server.stop()` this file is not deleted and you have to remove it manually. After that you can create a Typex TLV object.
 
-    >>> typex_tlv_state = rotorsim.TypexState.get_default_state()
-    >>> typex_tlv = typex_tlv_state.as_rotor_machine(tlv_server)
+    >>> state_proc = rotorsim.StateHelper(tlv_server.address)
+    >>> typex_tlv_state = state_proc.get_default_state('Typex')
+    >>> typex_tlv = rotorsim.RotorMachine(typex_tlv_state, tlv_server.address)
     >>> 
     >>> tlv_server.list_objects()
     ['rotorproxy:0']
