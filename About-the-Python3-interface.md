@@ -71,9 +71,9 @@ Please take note that rmsk2 ignores all characters that are not in the input alp
 
 One final tip with respect to the cleaning up. Both the `TlvServer` and the `RotorMachine` class offer `__enter__()`  and `__exit__()` methods which allow objects of these classes to interoperate with the `with` operator. Therefore this code 
   
-    >>> machine_state = rotorsim.SG39State.get_default_state()
+    >>> machine_spec = rotorsim.SG39State.get_default_config()
     >>> with rotorsim.tlvobject.TlvServer() as tlv_server, \
-             rotorsim.RotorMachine(machine_state.render_state(), tlv_server.address) as machine
+             rotorsim.RotorMachine.from_machine_spec(machine_spec, tlv_server.address) as machine:
              ...
 
 does create a `TlvServer` object, starts the TLV server, creates a `RotorMachine` object, uses it and in the end calls `delete()` on the `RotorMachine` object and stops the TLV server in a convenient and safe fashion. This should also ensure that UNIX domain socket files are never left behind even in case of errors and exceptions.
