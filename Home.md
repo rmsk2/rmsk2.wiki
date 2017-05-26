@@ -112,9 +112,9 @@ Comment out the previous line in `SConstruct` in order to simulate a functional 
 Uncomment the previous line in order to include three Enigma variants (M3, M4 and Services) in `rotorvis`.
 
     # Build Typex with a dual printer
-    #rmsk_defines['TYPEX_DUAL_PRINTER'] = 'typexdual'
+    rmsk_defines['TYPEX_DUAL_PRINTER'] = 'typexdual'
 
-Uncomment the previous line to build the graphical Typex simulator with a dual printer.
+Comment out the previous line to build the graphical Typex simulator without a dual printer.
 
 ## Extracting documentation from source code
 
