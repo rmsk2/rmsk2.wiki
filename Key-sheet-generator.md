@@ -19,13 +19,13 @@ while in the rmsk2 source or `dist` directory.
 There is also a command line version of the key sheet generator which is implemented in the Python3 module  `keygencli.py`. By executing `python3 keygencli.py -h` (again while being in the rmsk2 source or `dist` directory) you can retrieve the following usage information:
 
 ```
-usage: keysheetgen.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
-                      CLASSIFICATION [-s] [-o DIRECTORY NAME] [--html]
-                      [--tlv-server TLV_SERVER]
-                      {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+usage: keygencli.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
+                    CLASSIFICATION [-s] [-o DIRECTORY NAME] [--html]
+                    [--tlv-server TLV_SERVER]
+                    {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
 
 positional arguments:
-  {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+  {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
                         Type of machine to generate a keysheet for
 
 optional arguments:
