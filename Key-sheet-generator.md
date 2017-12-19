@@ -22,10 +22,11 @@ There is also a command line version of the key sheet generator which is impleme
 usage: keygencli.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
                     CLASSIFICATION [-s] [-o DIRECTORY NAME] [--html]
                     [--tlv-server TLV_SERVER]
-                    {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+                    [-t {grundstellung,post1940,pre1940,sigaba}]
+                    {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
 
 positional arguments:
-  {M3,Services,M3D,ServicesD,ServicesUhr,M4,M4KGr,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+  {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
                         Type of machine to generate a keysheet for
 
 optional arguments:
@@ -45,11 +46,13 @@ optional arguments:
   --html                Generate HTML not text output
   --tlv-server TLV_SERVER
                         Path to TLV server binary
+  -t {grundstellung,post1940,pre1940,sigaba}, --msg-proc-type {grundstellung,post1940,pre1940,sigaba}
+                        Type of message procedure
 ```
 
 As an example, in order to print a KL7 key sheet for January 1957 in text format to the console for use in a key named 'Key Nr. 455' that is top secret you would issue the command:
 
-    python3 keygencli.py KL7 -y 1957 -m 1 -n "Key Nr. 455" -c "TOP SECRET"
+    python3 keygencli.py KL7 -y 1957 -m 1 -n "Key Nr. 455" -c "TOP SECRET" -t grundstellung
 
 # How to find the TLV server
 
