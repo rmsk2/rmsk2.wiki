@@ -106,9 +106,9 @@ RBSYO RZFXG MNQQH MZ
 
 # Grundstellung and SIGABA
 
-The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O was the official zero position. In contrast to all other machines implemented by rmsk2 the SIGABA Grundstellung procedure, which is described [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position and sends their Grundstellung encrypted version to the receiver. On top of that the indicator group consists only of five characters. The rotor positions are used as the starting positions for the cipher and the control rotors. The index rotors are not set through the message procedure.
+The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O was the official zero position. In contrast to all other machines implemented by rmsk2 the SIGABA Grundstellung procedure, which is described [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position for the cipher and the control rotors and sends their "Grundstellung-encrypted" version to the receiver. The index rotors are not set through the message procedure.
 
-The following command was used:
+Here an example. The following command was issued
 
 ```
 ./enigproc.py encrypt -i egal_short.txt -f CSP889state.ini -s GTZUJ -g asefg -t grundstellung
@@ -143,4 +143,6 @@ TIFIP ZQEAF TNSKJ OLROH OWNXG XOQCP YFUGT AIGKE GWJIX UYXXX
 JTDOZ GTZUJ
 
 ```
+
+Header fields are seperated by - characters. The first field contains a date/time group in the format DDHHMM <month> YYYY. The second field holds a message counter and the overall number of message parts (X OF Y). The third field gives the number of characters of the ciphertext.
 
