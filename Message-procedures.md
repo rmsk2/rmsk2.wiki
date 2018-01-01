@@ -10,7 +10,7 @@ Message procedures play a vital role in determining how difficult or easy it is 
 
 # The enigproc.py program
 
-The program `enigproc.py` implements four different message procedures each of which can be used with a subset of all the simulators implemented by rmsk2. In particular the message procedure that enabled the polish break in mentioned above is implemented for all Enigma like machines and can be used by specifiying the `pre1940` parameter for the `-t` option. Here the result of `enigproc.py -h`:
+The program `enigproc.py` implements four (well five) different message procedures each of which can be used with a subset of all the simulators implemented by rmsk2. In particular the message procedure that enabled the polish break in mentioned above is implemented for all Enigma like machines and can be used by specifiying the `pre1940` parameter for the `-t` option. Here the result of `enigproc.py -h`:
 
 ```
 usage: enigproc.py [-h] [-i IN_FILE] [-o OUT_FILE] -f CONFIG_FILE
@@ -50,19 +50,23 @@ Example: enigproc.py encrypt -f state.ini -i input.txt -s "dff gtr lki vfd" -t
 post1940
 ```
 
+You need to be aware of the fact that the result of a decryption my not be identical to the plaintext. This is the case because the raw plaintext is converted to a transport format before encryption. This format depends on the machine and can involve deletion of space characters and/or transforming punctuation marks into combinations of letters.
+
+A note with respect to the `-m` option. What this does is to encode UTF-8 Unicode strings into a form that only contains the characters etaoinsrhldbcfgkmpquwy. These are then encrypted with the Vigenere cipher to flatten the character distribution a bit. The Vigenere result is then subjected to the rotor machine cipher. This allows to en- and decipher Unicode strings without losing special characters and/or formatting information. It also lengthens the cipher text quite a bit. This feature makes no sense in a historical context, but it is fun to have when dealing with 21st century real world  plaintexts and it ensures that the decrypted plaintext is identical to the original.
+
 # The Grundstellung procedure
 
-This procedure is available for all machines that are implemented by rmsk2 apart from SIGABA and is some ways the most simple. Key sheets using this procedure contain a Grundstellung or basic setting for all settable rotors of the machine. Let the number of settable rotors be k. The operator then chooses a random k letter string which is sent in the clear to the recipient. In order to determine which rotor position is to be used when starting the encryption the sender sets up the machine in such a way that its settable rotors are at the Grundstellung. The operator then encrypts the random k letter string using the Grundstellung. The resulting k letter encryption result is then used as the starting position for encryption of the message body. Historically this procedure was used with the Nema and (in priciple even though not in detail) with the KL7. 
+This procedure is available for all machines that are implemented by rmsk2 apart from SIGABA and is in some ways the most simple. Key sheets using this procedure contain a Grundstellung or basic setting for all settable rotors of the machine. Let the number of settable rotors be k. The operator then chooses a random k letter string which is sent in the clear to the recipient. In order to determine which rotor position is to be used when starting the encryption the sender sets up the machine in such a way that its settable rotors are at the Grundstellung. The operator then encrypts the random k letter string using the Grundstellung. The resulting k letter encryption result is then used as the starting position for encryption of the message body. Historically this procedure was used with the Nema and (in priciple even though not in detail) with the KL7. 
 
 The other way to do this is to choose a random rotor starting position, encrypt it under the basic setting and send the encryption result to the receiver. Historically this was also used with some machines (see for instance Grundstellung and SIGABA below). What I like about the procedure described here is that it does not establish any usable relations between the machine settings and the indicator groups for most machines. And more importantly the machine itself is used to mitigate operator errors stemming from stereotypical and non random selection of indicator groups.
 
-## Grundstellung and Typex and KL7
+## Grundstellung and Typex, KL7
 
 Typex has three special characters (X, Z and V) which are used for the blank character and letter shifts. These three characters therefore must not appear in the encrypted indicator. The same goes for the KL7 where the forbidden characters are (Z and J) which are used as a stand in for the blank character and letter shift.
 
 ## Grundstellung and SG39
 
-The SG39 has four rotors and three pin wheels. The three pin wheels have lettered positions. The maximum positions for the pin wheels are in the proper sequence Y, W and U. An indicator group has 10 random characters. Of the encryption result the first four letters are used as the starting position of the wired rotors. The remaining six are searched for the first character that is <= Y skipping everyting >= Y. In the remaining characters on <= W is searched and in the remaining a letter <= U has to appear. If such characters can not be found another indicator has to be generated.
+The SG39 has four rotors and three pin wheels. The three pin wheels have lettered positions. The maximum positions for the pin wheels are in the proper sequence Y, W and U. An indicator group has 10 random characters. Of the encryption result the first four letters are used as the starting position of the wired rotors. The remaining six are searched for the first character that is <= Y skipping everyting >= Y. In the remaining characters one <= W is searched and in the remaining a letter <= U has to appear. If such characters can not be found another indicator has to be generated.
 
 ## Example
 
