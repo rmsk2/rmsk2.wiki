@@ -52,17 +52,13 @@ post1940
 
 # The Grundstellung procedure
 
-This procedure is available for all machines that are implemented by rmsk2 and is some ways the most simple. Key sheets using this procedure contain a Grundstellung or basic setting for all settable rotors of the machine. Let the number of settable rotors be k. The operator then chooses a random k letter string which is sent in the clear to the recipient. In order to determine which rotor position is to be used when starting the encryption the sender sets up the machine in such a way that its settable rotors are at the Grundstellung. The operator then encrypts the random k letter string using the Grundstellung. The resulting k letter encryption result is then used as the starting position for encryption of the message body. Historically this procedure was used with the Nema and (in priciple even though not in detail) with the KL7. 
+This procedure is available for all machines that are implemented by rmsk2 apart from SIGABA and is some ways the most simple. Key sheets using this procedure contain a Grundstellung or basic setting for all settable rotors of the machine. Let the number of settable rotors be k. The operator then chooses a random k letter string which is sent in the clear to the recipient. In order to determine which rotor position is to be used when starting the encryption the sender sets up the machine in such a way that its settable rotors are at the Grundstellung. The operator then encrypts the random k letter string using the Grundstellung. The resulting k letter encryption result is then used as the starting position for encryption of the message body. Historically this procedure was used with the Nema and (in priciple even though not in detail) with the KL7. 
 
 The other way to do this is to choose a random rotor starting position, encrypt it under the basic setting and send the encryption result to the receiver. Historically this was also used with some machines. What I like about the procedure implemented in rmsk2 is that it does not establish any usable relations between the machine settings and the indicator groups for most machines (see also below). And more importantly the machine itself is used to mitigate operator errors stemming from stereotypical and non random selection of indicator groups.
 
-## Grundstellung and SIGABA
+## Grundstellung and Typex and KL7
 
-The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O as the official zero position. When using rmsk2's Grundstellung procedure one therefore has to make sure that the encryption result of the randomly chosen indicator does not contain the offending characters. On top of that the indicator group consists only of five characters. The resulting rotor positions are used as the starting positions for cipher and control rotors. The index rotors are not set through the message procedure.
-
-## Grundstellung an Typex
-
-Typex has three special characters (X, Z and V) which are used for the blank character and letter shifts. These three characters therefore must not appear in the encrypted indicator.
+Typex has three special characters (X, Z and V) which are used for the blank character and letter shifts. These three characters therefore must not appear in the encrypted indicator. The same goes for the KL7 where the forbidden characters are (Z and J) which are used as a stand in for the blank character and letter shift.
 
 ## Grundstellung and SG39
 
@@ -108,4 +104,43 @@ RBSYO RZFXG MNQQH MZ
 
 ```
 
+# Grundstellung and SIGABA
+
+The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O was the official zero position. In contrast to all other machines implemented by rmsk2 the SIGABA Grundstellung procedure, which is described [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position and sends their Grundstellung encrypted version to the receiver. On top of that the indicator group consists only of five characters. The rotor positions are used as the starting positions for the cipher and the control rotors. The index rotors are not set through the message procedure.
+
+The following command was used:
+
+```
+./enigproc.py encrypt -i egal_short.txt -f CSP889state.ini -s GTZUJ -g asefg -t grundstellung
+```
+
+which resulted in the following output:
+
+```
+011423Z JAN 2018 - 1 OF 1 - 1037
+
+GTZUJ JTDOZ QIBDK JISLS JHCXR RZXWJ VWPMN JIJWX DEGPR EXMIO
+GBLNP QZEYS MBYPC JJSLM YVFHP UXIXY XTXCD VAOSH XQFGM KNFVE
+YNGDQ ACYTT FQXPW BOSTK YIROG HKDEE DQPVR ONKHI IKHZW VWKSG
+OUFAH VEWZU TRCPZ NKNCZ KAVKN DWKLY JPHBP TOYDD YDHET XJVTB
+TOQKG TVIVZ EVGOP DQODO TCTCS DXYHW IGGGH SKVPI XYSTU CLNUX
+KAFNJ RRZKT FCOPU VRKRU XTZQS PWWVM LQPAW XIEAK PYKRL BSNDX
+YGYHX FDTLT LGUXI DMBWD YYFEI GSHRV QPXWX SAQLN VJHAB DKJNR
+WCQES KRHQU DLWBL NNEPZ BJRMC MOCEM LJXFC RFPLH JSAFA GVGKT
+RBLWN ZNZZM NSKGX RIACG UENUK SDQJG QMHKT UYYSY POGEF ZZVCR
+AHAOU UGHSO XLRRY HRCHI TWSLV ERQKO VNKAW QXFDB EPJSI MNPPW
+BZIRX NXWZC IUKPY AAYPH LSBLA OTDPN DMTIW NGEHK GABPX MLFEY
+TCYZP KOADJ BVEFU SIAIM XTHEV IYVPV EMVUS MCUJL PSRGA HUHFG
+CJEQB GKHGI BKADR ZAEWW THBDB ZEGKA MBVYL YAMWR YHSQF PPENL
+ENDWF HZURB CPJHR GZNJL EDXGB OFUBB LELBS RCWUG EHFRU NRUSH
+JKGUN CFZIK STYUF VKSPV OQDAR DYLTP NCJZG MERFC KKURW YLGJG
+IIRSA MDAST BIQZN AKJZR MVYHT SBHYU WCALA NHQBP VJYMI DKTRG
+WKKDQ VSYJZ MMCZF YSOPO QWAGP SDKJZ LLIRE MKEBI ORYSL QCWAI
+DSGSZ AJDYQ BBOIS XEEZH XRIDN QGMQV RZKIZ JJQIX DVHMX XJORU
+OARYD OECJN GXTEH CDVZF QLQAZ YCYNA ZXBDB LESSK UTIVD HWHFD
+KZAYE JGWEG EGYIK EEDQX ZLSMU EVLJR VOEBQ FBHRB ZRHCV FIMMR
+TIFIP ZQEAF TNSKJ OLROH OWNXG XOQCP YFUGT AIGKE GWJIX UYXXX
+JTDOZ GTZUJ
+
+```
 
