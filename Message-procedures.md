@@ -73,7 +73,7 @@ The SG39 has four rotors and three pin wheels. The three pin wheels have lettere
 The following message is encrypted using a Nema with the Grundstellung procedure. The command used is 
 
 ```
-./enigproc.py encrypt -i inputfile.txt -f NEMAstate.ini -s GTZUJ -g asefghkihz -t grundstellung
+./enigproc.py encrypt -i inputfile.txt -s GTZUJ -g asefghkihz -t grundstellung -f NEMAstate.ini
 ```
 
 The resulting output looks as follows. The message has been split into three parts. The header data is separated by = signs. The first part is the system indicator (here GTZUJ). This is followed by the number of the message part and the full number of all message parts (for instance 1/3). After that we see the number of groups in the message part (here 70) and finally the indicator group.
@@ -110,12 +110,12 @@ RBSYO RZFXG MNQQH MZ
 
 # Grundstellung and SIGABA
 
-The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O was the official zero position. In contrast to all other machines implemented by rmsk2 the SIGABA Grundstellung procedure, which is described [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position for the cipher and the control rotors and sends their "Grundstellung-encrypted" version to the receiver. The index rotors are not set through the message procedure.
+In contrast to the general rmsk2 Grundstellung procedure described above the SIGABA Grundstellung procedure, which is described [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position for the cipher and the control rotors and sends their "Grundstellung-encrypted" version to the receiver. The index rotors are not set through the message procedure. The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O was the official zero position.
 
 Here an example. This command was issued
 
 ```
-./enigproc.py encrypt -i egal_short.txt -f CSP889state.ini -s GTZUJ -g asefg -t grundstellung
+./enigproc.py encrypt -i egal_short.txt -s GTZUJ -g asefg -t grundstellung -f CSP889state.ini
 ```
 
 which resulted in the following output:
@@ -149,5 +149,18 @@ JTDOZ GTZUJ
 ```
 
 Header fields are seperated by - characters. The first field contains a date/time group in the format DDHHMM Month YYYY. The second field holds a message counter and the overall number of message parts (X OF Y). The third field gives the number of characters of the ciphertext. The last ciphertext group is UYXXX. Note the padding with three X'es to fill up the last group. The first two and last two groups are the so called external and internal indicators. The external indicator (here GTZUJ) is the system indicator and the internal indicator (here JTDOZ) contains the encrypted starting positions of the cipher and control rotors.
+
+# The SIGABA specific procedure
+
+According to the SIGABA [operating instructions](https://maritime.org/doc/crypto/ecm/sec03.htm#pg29) the US Navy typically used another messaging procedure. Here the control and cipher rotors are first all set to O. After that a random five letter string not containing the letters O and Z is determined. This five letter string is sent unenciphered to the recipient. The operator then uses the numerical keys 1-5 (in the rmsk2 simulator these are symbolized by the litte keys beneath the control rotors) to step the control rotors to the randomly chosen positions. Doing this also steps the cipher rotors. The final position reached by the cipher rotors is then used to encrypt the message body. Messages are formatted in the same way as with the SIGABA Grundstellung procedure. A command simular to this could be used to encipher a message:
+
+```
+./enigproc.py encrypt -i egal_short.txt -s GTZUJ -g asefg -t sigaba -f CSP889state.ini
+```
+
+# The post 1940 Enigma procedure
+
+
+# The pre 1940 Enigma procedure
 
 
