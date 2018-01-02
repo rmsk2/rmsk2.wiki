@@ -58,7 +58,7 @@ A note with respect to the `-m` option. What this does is to encode UTF-8 Unicod
 
 This procedure is available for all machines that are implemented by rmsk2 apart from SIGABA and is in some ways the most simple. Key sheets using this procedure contain a Grundstellung or basic setting for all settable rotors of the machine. Let the number of settable rotors be k. The operator then chooses a random k letter string which is sent in the clear to the recipient. In order to determine which rotor position is to be used when starting the encryption the sender sets up the machine in such a way that its settable rotors are at the Grundstellung. The operator then encrypts the random k letter string using the Grundstellung. The resulting k letter encryption result is then used as the starting position for encryption of the message body. Historically this procedure was used with the Nema and (in priciple even though not in detail) with the KL7. 
 
-The other way to do this is to choose a random rotor starting position, encrypt it under the basic setting and send the encryption result to the receiver. Historically this was also used with some machines (see for instance Grundstellung and SIGABA below). What I like about the procedure described here is that it does not establish any usable relations between the machine settings and the indicator groups for most machines. And more importantly the machine itself is used to mitigate operator errors stemming from stereotypical and non random selection of indicator groups.
+The other way to do this is to choose a random rotor starting position, encrypt it under the basic setting and send the encryption result to the receiver. Historically this was also used with some machines (see for instance Grundstellung and SIGABA below). What I like about the procedure described here is that it does not establish any usable relations between the machine settings and the indicator groups for most machines. And more importantly the machine itself is used to mitigate operator errors stemming from stereotypical or non random selection of indicator groups.
 
 ## Grundstellung and Typex, KL7
 
@@ -158,6 +158,37 @@ According to the SIGABA [operating instructions](https://maritime.org/doc/crypto
 ./enigproc.py encrypt -i egal_short.txt -s GTZUJ -t sigaba -f CSP889state.ini
 ```
 
+Resulting in the output:
+
+```
+022150Z JAN 2018 - 1 OF 1 - 1037
+
+GTZUJ PGCYJ GNGVX IYLUP RJOCT IXUJF PPBWL TJXLZ FGNEF IQEJN
+MNRXB QYIWV WUFYI JCFAM FEPCK CSXUW MWRTL IYXMK FEERP PRXMT
+WTIVF AQBCP NLUXJ UAEWH LALGT RCSRS OJFTU DMUSB TSGAC IUUFP
+ZTJFE HKNEM SUBDP EZVQL YSKTI ORPQP PIRQX RQFTQ EPRBH PZYCH
+GOQRZ JPMJE GGCQQ JOAWF NNBCE RMBJX QTOYF EMIPH LMAOG ZCFAA
+AKTNR YSMPK NDJYR NOEKZ HXABR VBTQW BNRFT CGCUK RJWSV YFMDQ
+ULRJK BUDVX JSXYO PLUXN YJDGC HIMBE ZRRWO NRPLR VJLXO GYAPO
+DMAAG SHSNS AMRLX VGHAI INSVI QPTHL USJSM ZFUTP OJTKY DHEZE
+ZJAIP DXAGG NTYTJ KVMQA BHMXM CWJCG PVUMD DYVKP YYPNU CZNKE
+JWRLT SNOCR WSIYA MFRYL WDTWS EAFKK OXNNN FKCGL OARZJ IGDXO
+VIVPG KGUQD PCUUG GRWLA QBKXW UBKJX ATQZZ TCCLZ FLHCB QPBOQ
+KFIBL DKBID XGEUQ DIQBN RZRZH DFARK FPCMW QFRMX WBYDW VNEPU
+UUNHU ADFMK RDJMO JFTBW YNZSJ NQAGT PMGCK FPOCS EQBBW MAXCZ
+PAFFC MQXNB EBBEA OYUDT LAQCF QGIRT LYVKL OYUGA FRGTE KQUOU
+TSQPF XWBUC XHTEA VIGAO CLNUX CQOTH ZFVFM YWFAG XSSYV MFYBU
+FSGWJ GAFOW RCPXA DDGMZ UXAGS IIKBV OMCAZ LZHDD SRXQS BTHUC
+NSEJW JVYWE XFDLF ENTOP ZPTKP HTUIS WYNMM UIKZE LASEO KPWBR
+HRLVD XAYQC RDDQP RNZYC MDZLL AFVQJ SHEUC DHWOA NZJYL XCTID
+JYCMT XCCMA EBKVA DDEUT KZHEA CFNQI EDPSD ECQDU TVNGV PLCXZ
+AYWKY ZTUIX RMZBG QQDZP YWYOE FYTBT RIQUY PNWCL YOXZJ HMPJP
+OZQVR LVGYM RBJCE PAJHF MQJWH JNKNJ PPTCM BUIUC WMCHW RIXXX
+PGCYJ GTZUJ
+```
+
+The second and second but last groups hold the values used to step the control and cipher rotors to their starting position. These groups therefore give away the starting positions of the control rotors at the beginning of the encipherment of the message body. It is interesting to note that the US Navy did not deem this information to be sensitive enough to warrant an encrypted transfer.
+
 # The post 1940 Enigma procedure
 
 The german army and air force used the following procedure from 1940 onward. It is also described [here](http://users.telenet.be/d.rijmenants/en/enigmaproc.htm). The operator first selects a random basic setting and moves the three rotors to these positions. After that a random rotor starting position for the message body is determined and enciphered using the random basic setting. The random basic setting is sent in the clear along with the enciphered message starting position to the recipient and the message body is encrypted with the random message starting position. Wait, what? The basic setting is sent in the clear? Yes, but this is no problem, because it does not tell the adversary the actual rotor position as this is hidden by the ring settings valid for the day. 
@@ -202,7 +233,7 @@ BHVQA UOGLO VYGVC IZPAX UULQS RQBJI OQPSD RBLCM DLOZA IKQNQ
 NKHDY BZTMG XHZVQ QOREA ZNUZA XMRXO QVHXO QP
 ```
 
-You find the padded Kenngruppe as the first group in each message part. The four raw Kenngruppen are specified by the `-s` option. The header has five fields which are separated by = characters. The first field specifies the time on which the message was sent, the second gives the total number of message parts (Teile), the next contains the number (Teil) of the current message part. After that the number of characters in the message part follows. Finally the random basic setting and the encrypted message starting position are given. I have taken the freedom to adapt this procedure also to four and five rotor machines like the M4, Tirpitz, Railway, Abwehr and Typex.
+You find the padded Kenngruppe as the first group in each message part. The four raw Kenngruppen are specified by the `-s` option. The header has five fields which are separated by = characters. The first field specifies the time on which the message was sent, the second gives the total number of message parts (Teile), the next contains the number (Teil) of the current message part. After that the number of characters in the message part follows. Finally the random basic setting and the encrypted message starting position are given. I have taken the freedom to adapt this procedure to four and five rotor machines like the M4, Tirpitz, Railway, Abwehr and Typex.
 
 
 # The pre 1940 Enigma procedure
@@ -247,4 +278,4 @@ LJEJI LMAGK LIQBX IIKQW PHBCU QDNYB IAKWF OKJGV VHRMQ XAWYH
 LFGFT PFMRX ULXFU FKIZJ NEEZZ BIBIG ODVBK FS
 ```
 
-I have taken the freedom to adapt this procedure also to four and five rotor machines like the M4, Tirpitz, Railway, Abwehr and Typex.
+I have taken the freedom to adapt this procedure to four and five rotor machines like the M4, Tirpitz, Railway, Abwehr and Typex.
