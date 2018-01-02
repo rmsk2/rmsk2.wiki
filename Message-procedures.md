@@ -155,14 +155,14 @@ Header fields are seperated by - characters. The first field contains a date/tim
 According to the SIGABA [operating instructions](https://maritime.org/doc/crypto/ecm/sec03.htm#pg29) the US Navy typically used another messaging procedure. Here the control and cipher rotors are first all set to O. After that a random five letter string not containing the letters O and Z is determined. This five letter string is sent unenciphered to the recipient. The operator then uses the numerical keys 1-5 (in the rmsk2 simulator these are symbolized by the litte keys beneath the control rotors) to step the control rotors to the randomly chosen positions. Doing this also steps the cipher rotors. The final position reached by the cipher rotors is then used to encrypt the message body. Messages are formatted in the same way as with the SIGABA Grundstellung procedure. A command similar to this could be used to encipher a message:
 
 ```
-./enigproc.py encrypt -i egal_short.txt -s GTZUJ -g asefg -t sigaba -f CSP889state.ini
+./enigproc.py encrypt -i egal_short.txt -s GTZUJ -t sigaba -f CSP889state.ini
 ```
 
 # The post 1940 Enigma procedure
 
 The german army and air force used the following procedure from 1940 onward. It is also described [here](http://users.telenet.be/d.rijmenants/en/enigmaproc.htm). The operator first selects a random basic setting and moves the three rotors to these positions. After that a random rotor starting position for the message body is determined and enciphered using the random basic setting. The random basic setting is sent in the clear along with the enciphered message starting position to the recipient and the message body is encrypted with the random message starting position. Wait, what? The basic setting is sent in the clear? Yes, but this is no problem, because it does not tell the adversary the actual rotor position as this is hidden by the ring settings valid for the day. 
 
-The system indicator takes the form of so called Kenngruppen. For each day four random three letter strings were provided on the key sheets. The operator had to select one of these pad them at the front with two additional random letters and send them along with the message. Here an example using a command similar to
+The system indicator takes the form of so called Kenngruppen. For each day four random three letter strings were provided on the key sheets. The operator had to select one of these, pad them at the front with two additional random letters and send them along with the message. Here an example using a command similar to
 
 ```
 ./enigproc.py encrypt -i egal_short.txt -s "ert ghj tgf vbg" -t post1940 -f Enigmastate.ini
@@ -202,12 +202,12 @@ BHVQA UOGLO VYGVC IZPAX UULQS RQBJI OQPSD RBLCM DLOZA IKQNQ
 NKHDY BZTMG XHZVQ QOREA ZNUZA XMRXO QVHXO QP
 ```
 
-You find the padded Kenngruppe as the first group in each message part. The four raw Kenngruppen are specified by the `-s` option. The header has five fields which are separated by = characters. The first field specifies the time on which the message was sent, the second gives the total number of message parts (Teile), the next contains the number (Teil) of the current message part. After that the number of characters in the message part follows. Finally the random basic setting and the encrypted message starting position are given. I have take the freedom to adapt this procedure also to four rotor machines like the M4, Tirpitz, Railway and Abwehr.
+You find the padded Kenngruppe as the first group in each message part. The four raw Kenngruppen are specified by the `-s` option. The header has five fields which are separated by = characters. The first field specifies the time on which the message was sent, the second gives the total number of message parts (Teile), the next contains the number (Teil) of the current message part. After that the number of characters in the message part follows. Finally the random basic setting and the encrypted message starting position are given. I have taken the freedom to adapt this procedure also to four and five rotor machines like the M4, Tirpitz, Railway, Abwehr and Typex.
 
 
 # The pre 1940 Enigma procedure
 
-Messages created using the pre 1940 procedure look exactly the same. They differ in the way the indicators in header field five are derived. The key sheets for the pre 1940 procedure specify a three letter Grundstellung which is used to set the position of the three Enigma rotors. After that a random message starting position is chosen and encrypted twice under the basic setting. The resulting six letters are then sent to the recipient in the message header. The message body is enciphered using the random message starting position. The knowledge that the plaintext of the two three letter groups in the header was the same together with quite a bit of mathematics allowed the polish codebreakers to determine the daily rotor settings of the Enigma. One can use this message procedure by issuing a command like 
+Messages created using the pre 1940 procedure look exactly the same. They differ in the way the indicators in header field five are derived. The key sheets for the pre 1940 procedure specify a three letter Grundstellung which is used to set the position of the three Enigma rotors. After that a random message starting position is chosen and encrypted twice under the basic setting. The resulting six letters are then sent to the recipient in the message header. The message body is enciphered using the random message starting position. The knowledge that the plaintext of the two three letter groups in the header was the same, together with quite a bit of mathematics, allowed the polish codebreakers to determine the daily rotor settings of the Enigma. One can use this message procedure by issuing a command like 
 
 ```
 ./enigproc.py encrypt -i egal_short.txt -s "ert ghj tgf vbg" -g rtu -t pre1940 -f Enigmastate.ini
@@ -247,4 +247,4 @@ LJEJI LMAGK LIQBX IIKQW PHBCU QDNYB IAKWF OKJGV VHRMQ XAWYH
 LFGFT PFMRX ULXFU FKIZJ NEEZZ BIBIG ODVBK FS
 ```
 
- I have take the freedom to adapt this procedure also to four rotor machines like the M4, Tirpitz, Railway and Abwehr.
+I have taken the freedom to adapt this procedure also to four and five rotor machines like the M4, Tirpitz, Railway, Abwehr and Typex.
