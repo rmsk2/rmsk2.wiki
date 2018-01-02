@@ -10,7 +10,7 @@ Message procedures play a vital role in determining how difficult or easy it is 
 
 # The enigproc.py program
 
-The program `enigproc.py` implements four (well five) different message procedures each of which can be used with a subset of all the simulators implemented by rmsk2. In particular the message procedure that enabled the polish break in mentioned above is implemented for all Enigma like machines and can be used by specifiying the `pre1940` parameter for the `-t` option. Here the result of `enigproc.py -h`:
+The program `enigproc.py` implements four, well five given that the SIGABA Grundstellung procedure is different from the normal Grundstellung procedure, message procedures each of which can be used with a subset of all the simulators implemented by rmsk2. The `-t` option allows to choose between these message procedures. Here the result of `enigproc.py -h`:
 
 ```
 usage: enigproc.py [-h] [-i IN_FILE] [-o OUT_FILE] -f CONFIG_FILE
@@ -66,7 +66,7 @@ Typex has three special characters (X, Z and V) which are used for the blank cha
 
 ## Grundstellung and SG39
 
-The SG39 has four rotors and three pin wheels. The three pin wheels have lettered positions. The maximum positions for the pin wheels are in the proper sequence Y, W and U. An indicator group has 10 random characters. Of the encryption result the first four letters are used as the starting position of the wired rotors. The remaining six are searched for the first character that is <= Y skipping everyting >= Y. In the remaining characters one <= W is searched and in the remaining a letter <= U has to appear. If such characters can not be found another indicator has to be generated.
+The SG39 has four rotors and three pin wheels. The three pin wheels have lettered positions. The maximum positions for the pin wheels are in the proper sequence Y, W and U. An indicator group has 10 random characters. Of the encryption result the first four letters are used as the starting position of the wired rotors. The remaining six are searched for the first character that is <= Y skipping everyting >= Y. In the remaining characters one <= W is searched and in the remaining a letter <= U has to appear. If such characters can not be found another indicator has to be generated. This message procedure was invented by me and has no historical basis.
 
 ## Example
 
@@ -110,7 +110,7 @@ RBSYO RZFXG MNQQH MZ
 
 # Grundstellung and SIGABA
 
-In contrast to the general rmsk2 Grundstellung procedure described above the SIGABA Grundstellung procedure, which is described [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position for the cipher and the control rotors and sends their "Grundstellung-encrypted" version to the receiver. The index rotors are not set through the message procedure. The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions. Z was used to encode the blank character and O was the official zero position.
+In contrast to the general rmsk2 Grundstellung procedure described above the SIGABA Grundstellung procedure, which is defined [here](https://maritime.org/doc/crypto/ecm/sec03.htm#pg31), uses the randomly chosen five letter group directly as the rotor starting position for the cipher and the control rotors when encrypting the message body. This start position is first encrypted with the SIGABA (where the cipher and control rotors have been set to the five letter basic setting or Grundstellung) and then sent to the receiver as part of the message. The index rotors are not set through the message procedure. The manuals describing the use of the SIGABA require that the letters O and Z are not used for rotor starting positions as Z was used to encode the blank character and O was the official zero position.
 
 Here an example. This command was issued
 
@@ -152,7 +152,7 @@ Header fields are seperated by - characters. The first field contains a date/tim
 
 # The SIGABA specific procedure
 
-According to the SIGABA [operating instructions](https://maritime.org/doc/crypto/ecm/sec03.htm#pg29) the US Navy typically used another messaging procedure. Here the control and cipher rotors are first all set to O. After that a random five letter string not containing the letters O and Z is determined. This five letter string is sent unenciphered to the recipient. The operator then uses the numerical keys 1-5 (in the rmsk2 simulator these are symbolized by the litte keys beneath the control rotors) to step the control rotors to the randomly chosen positions. Doing this also steps the cipher rotors. The final position reached by the cipher rotors is then used to encrypt the message body. Messages are formatted in the same way as with the SIGABA Grundstellung procedure. A command similar to this could be used to encipher a message:
+According to the SIGABA [operating instructions](https://maritime.org/doc/crypto/ecm/sec03.htm#pg29) the US Navy typically used another messaging procedure. Here the control and cipher rotors are first all set to O. After that a random five letter string not containing the letters O and Z is determined. This five letter string is sent unenciphered to the recipient. The operator then uses the numerical keys 1-5 (in the rmsk2 simulator these are symbolized by the litte keys beneath the control rotors) to step the control rotors to the randomly chosen positions. Doing this also steps the cipher rotors. The final position reached by the cipher and control rotors is then used to encrypt the message body. Messages are formatted in the same way as with the SIGABA Grundstellung procedure. A command similar to this could be used to encipher a message:
 
 ```
 ./enigproc.py encrypt -i egal_short.txt -s GTZUJ -t sigaba -f CSP889state.ini
