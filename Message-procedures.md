@@ -62,7 +62,7 @@ The other way to do this is to choose a random rotor starting position, encrypt 
 
 ## Grundstellung and Typex, KL7
 
-Typex has three special characters (X, Z and V) which are used for the blank character and letter shifts. These three characters therefore must not appear in the encrypted indicator. The same goes for the KL7 where the forbidden characters are (Z and J) which are used as a stand in for the blank character and letter shift.
+Typex has three special characters (X, Z and V) which are used for the blank character and letter shifts. These three characters therefore must not appear in the encrypted indicator. The same goes for the KL7 where the forbidden characters are Z and J, which are used as a stand in for the blank character and letter shift.
 
 ## Grundstellung and SG39
 
