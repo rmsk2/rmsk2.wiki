@@ -15,22 +15,34 @@ First parameter has to be machine type. Valid values are:
 Abwehr KD KL7 M3 M4 Nema Railway SG39 SIGABA Services Tirpitz Typex 
 
 Allowed options:
-  -h [ --help ]                     Produce help message
-  --random                          Generate random machine state. Optional.
-  --randparm arg                    Generate random machine state using the 
-                                    string supplied as the value of this option
-                                    as a parameter. Optional.
-  -p [ --positions ] arg (=xnoposx) Desired positions of settable rotors.
-  -i [ --input-file ] arg           Read input data from this file and pipe it 
-                                    to stdout. Optional. stdin used if missing 
-                                    and --pipe specified.
-  --stdout                          Force generated state to also be written to
-                                    stdout. Has no effect if no output file was
-                                    specified.
-  --pipe                            Pipe input data from stdin to stdout. Has 
-                                    no effect if an input file was specified.
-  -o [ --output-file ] arg          Save generated state in this output file. 
-                                    Optional. stdout used if missing.
+  -h [ --help ]                       Produce help message
+  --random                            Generate random machine state. Optional.
+  --randparm arg                      Generate random machine state using the 
+                                      string supplied as the value of this 
+                                      option as a parameter. Optional.
+  -p [ --positions ] arg (=xxnoposxx) Desired positions of settable rotors.
+  -i [ --input-file ] arg             Read input data from this file and pipe 
+                                      it to stdout. Optional. stdin used if 
+                                      missing and --pipe specified.
+  --stdout                            Force generated state to also be written 
+                                      to stdout. Has no effect if no output 
+                                      file was specified.
+  --pipe                              Pipe input data from stdin to stdout. Has
+                                      no effect if an input file was specified.
+  -o [ --output-file ] arg            Save generated state in this output file.
+                                      Optional. stdout used if missing.
+  --rand-set arg                      Create a random rotor set, use it to 
+                                      generate a machine state and store the 
+                                      rotor set in a file named as specified by
+                                      parameter. Optional.
+  --load-set arg                      Load a custom random rotor set from a 
+                                      file named as specified by parameter and 
+                                      use it to generate a machine state. 
+                                      Optional.
+  --no-delimiter                      Omit delimiter OxFF byte when writing to 
+                                      stdout. Only has an effect if 
+                                      --output-file is not used or --stdout is 
+                                      specified.
 
 Examples:
 
