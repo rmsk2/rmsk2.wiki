@@ -116,6 +116,11 @@ Uncomment the previous line in order to include three Enigma variants (M3, M4 an
 
 Comment out the previous line to build the graphical Typex simulator without a dual printer.
 
+    # Build all Enigma simulators without visualized plugboard
+    #rmsk_defines['ENIGMA_NO_PLUGBOARD'] = 'noplugboard'
+    
+If the previous line is uncommented the visualization of the plugboard is removed.
+
 ## Extracting documentation from source code
 
 Doxygen can be used to extract documentation from rsmk2's source code. Simply issue the command
