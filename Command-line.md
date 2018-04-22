@@ -70,6 +70,14 @@ When a valid machine type is specified as the first parameter and `-h` or `--hel
 
 In order to facilitate this mode of operation `rotorstate` can also pipe input information either contained in a file (use `-i`) or from its own stdin (use `--pipe`) to stdout in such a way that `rotorsim` can make use of it as input data for an en- or decryption.
 
+## Creating and loading custom rotor sets
+
+Through the `--rand-set` option `rotorstate` can generate a custom randomized rotor set in addition to a random machine state. In this case the generated machine state is created on the basis of the new custom rotor set. The rotor set data is saved in the file specified by the parameter of the `--rand-set` option. Alternatively `rotorstate` can be instructed through the `--load-set` to load a previously generated custom rotor set before generating a random machine state.
+
+It has to be noted that `rotorsim`, `enigproc`, `enigma` and `rotorvis` can make use of machine states based on custom rotor sets without any special precautions. This is possible because the machine state files contain the full permutation data independent of the fact whether the real or custom rotor sets have been used to generate the machine state. The GUI simulators also have menu items dealing with custom rotor sets,  which allow to generate, save and load such sets. Loading the correct custom rotor set is necessary before modifying a loaded machine state based on a custom rotor set or before the generation of a new one based on such a set. 
+
+This feature is intended to strengthen the rotor machine ciphers simulated by rmsk2 a bit. Using a custom rotor set should make it impossible for people, who are simply using tools written by others to decipher for instance Enigma messages created with a real machine, to read your messages. Be aware though that even a custom rotor set will most likely (depending on the machine and the amount of traffic available to the attacker) not keep out people who know what they are doing.
+
 ## Configuration information
 This section details the format used to describe rotor machine state information in `rotorstate`. 
 

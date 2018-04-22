@@ -23,10 +23,11 @@ usage: keygencli.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
                     CLASSIFICATION [-s] [-o DIRECTORY NAME] [--html]
                     [--tlv-server TLV_SERVER]
                     [-t {grundstellung,post1940,pre1940,sigaba}]
-                    {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+                    [--load-set LOAD_SET]
+                    {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY2695,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
 
 positional arguments:
-  {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY269,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
+  {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY2695,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
                         Type of machine to generate a keysheet for
 
 optional arguments:
@@ -48,11 +49,16 @@ optional arguments:
                         Path to TLV server binary
   -t {grundstellung,post1940,pre1940,sigaba}, --msg-proc-type {grundstellung,post1940,pre1940,sigaba}
                         Type of message procedure
+  --load-set LOAD_SET   File name of rotor set to load. Optional.
 ```
 
 As an example, in order to print a KL7 key sheet for January 1957 in text format to the console for use in a key named 'Key Nr. 455' that is top secret you would issue the command:
 
     python3 keygencli.py KL7 -y 1957 -m 1 -n "Key Nr. 455" -c "TOP SECRET" -t grundstellung
+
+# Using custom rotor sets
+
+The `rotorstate` tool allows to generate randomized custom rotor sets by using the `--rand-set` option. Both the command line and GUI version of the key sheet generator can make use of these custom rotor sets. In order to instruct the command line version of the key sheet generator to use a custom rotor set use the `--load-set` option. The GUI version lets you optionally choose a file containing rotor set data through the Rotor set to load edit box. It has to be noted that a custom rotor set leaves no real footprint in the key sheets genereated by the GUI and command line programs. It is only relevant when saving the machine states along with the key sheets. These states are generated using the loaded rotor set data if so desired by the user.
 
 # How to find the TLV server
 
