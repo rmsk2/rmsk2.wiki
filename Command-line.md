@@ -70,7 +70,7 @@ When a valid machine type is specified as the first parameter and `-h` or `--hel
 
 In order to facilitate this mode of operation `rotorstate` can also pipe input information either contained in a file (use `-i`) or from its own stdin (use `--pipe`) to stdout in such a way that `rotorsim` can make use of it as input data for an en- or decryption.
 
-The `--no-delimiter` option is intended to enable `rotorstate` to interoperate with the modern encoder of the `enigproc.py` program. Specifically it allows to feed the output of `rotorstate` (i.e. a machine state) via stdout directly to `enigproc.py` for encryption. As the modern encoder of `enigproc.py` enables any machine implemented by rmsk2 to process arbitrary Unicode input this allows in combination to encrypt machine states with any of the rotor machine supported by rmsk2. Example:
+The `--no-delimiter` option is intended to enable `rotorstate` to interoperate with the modern encoder of the `enigproc.py` program. Specifically it allows to feed the output of `rotorstate` (i.e. a machine state) via stdout directly to `enigproc.py` for encryption. As the modern encoder of `enigproc.py` enables any machine implemented by rmsk2 to process arbitrary Unicode input this allows in combination to encrypt machine states with any of the rotor machines supported by rmsk2. Example:
 
 ```
 ./rotorstate KL7 --random --stdout --no-delimiter | python3 enigproc.py encrypt -f egal.ini --modern -t post1940 -s "erg tzu jnb dft"
