@@ -222,16 +222,16 @@ The were two SIGABA variants: The original CSP889 and the improved CSP2900. Cons
 The Nema was issued with different sets of wired rotors and notch rings depending on the intended purpose of the machine. Some were used for training and some were kept under wraps and would only be issued in case of a war. Therefore there are the randomization parameters `training` and `war` which make sure that the rotor/notch ring sets of the corresponding variants are used. `--random` always generates random settings for the war model.
 
 ### Typex
-The Typex was used with several rotor sets during its lifetime, where the number of rotors in these sets could be as large as 240. `rotorsim`, `rotorvis` and `rotorsate` currently allow to use two rotor sets called SP02390 (the default set) and Y269. Therefore the randomizer parameters `sp02390` and `y269` are supported which force the generated state to make use of the corresponding rotor set. 
+The Typex was used with several rotor sets during its lifetime, where the number of rotors in these sets could be as large as 240. `rotorsim`, `rotorvis` and `rotorsate` currently allow to use three rotor sets called SP02390 (the default set), Y269 and Y2695 (rotor set Y269 with 5 turnover notches instead of four). Therefore the randomizer parameters `sp02390` and `y269` are supported which force the generated state to make use of the corresponding rotor set. 
 
-Additionally late war Typex models could be equipped with an optional plugboard. Use the randomizer parameters `plugs02390` or `plugsy269` in order to generate machine states that include a random plugboard configuration. The suffix of the randomization parameter value defines the rotor set to use. When the parameters `sp02390` or `y269` are specified no plugboard configuration is generated.
+Additionally late war Typex models could be equipped with an optional plugboard. Use the randomizer parameters `plugs02390` or `plugsy269` or `plugsy2695` in order to generate machine states that include a random plugboard configuration. The suffix of the randomization parameter value defines the rotor set to use. When the parameters `sp02390` or `y269` are specified no plugboard configuration is generated.
 
-If `--random` is specified a machine state using the default set without a plugboard is generated. It has to be noted that the `--rotorset` parameter expects the value `defaultset` when the rotor set SP02390 is to be used and the value `Y269` for the alternative rotor set. I.e. both of these values differ from the corresponding randomizer parameters.
+If `--random` is specified a machine state using the default set without a plugboard is generated.
 
 ### SG39
-The SG39 simulator supports primarily three randomizer parameters `one`, `two` and `three` each of which implements a stepping motion that was impossible on an Enigma. The name of each parameter describes which rotor is the fast rotor in the stepping motion, i.e. which rotor moves each time a character is processed. The default when simply using `--random` is to randomly choose one of these three parameters. 
+The SG39 simulator supports primarily three randomizer parameters `one`, `two` and `three` each of which sets the machine up to produce a stepping motion where the rightmost rotor always steps as with an Enigma but was impossible to achieve on an Enigma. Additionally the SG39 randomizer can setup the machine in a way that is called `special` stepping mode. Here the second rotor from the left is the one which alwys steps. The default when simply using `--random` is to randomly choose one of these four parameters. 
 
-Additionally the SG39 simulator also allows state randomization that results in an Enigma style stepping motion, where the relevant rotors have either 5, 7 or 9 notches. Correspondingly `enigma5`, `enigma7` and `enigma9` can also be used as randomization parameters.
+The SG39 simulator also allows state randomization that results in settings that make the SG39 compatible with an Enigma M4. The randomization parameter to use for this is `enigmam4`. In `enigmam4` mode the SG39 also makes use of the Enigma rotor set.
 
 # rotorsim
 
