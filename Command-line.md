@@ -224,7 +224,7 @@ The Nema was issued with different sets of wired rotors and notch rings dependin
 ### Typex
 The Typex was used with several rotor sets during its lifetime, where the number of rotors in these sets could be as large as 240. `rotorsim`, `rotorvis` and `rotorsate` currently allow to use three rotor sets called SP02390 (the default set), Y269 and Y2695 (rotor set Y269 with 5 turnover notches instead of four). Therefore the randomizer parameters `sp02390` and `y269` are supported which force the generated state to make use of the corresponding rotor set. 
 
-Additionally late war Typex models could be equipped with an optional plugboard. Use the randomizer parameters `plugs02390` or `plugsy269` or `plugsy2695` in order to generate machine states that include a random plugboard configuration. The suffix of the randomization parameter value defines the rotor set to use. When the parameters `sp02390` or `y269` are specified no plugboard configuration is generated.
+Additionally late war Typex models could be equipped with an optional plugboard. Use the randomizer parameters `plugs02390`, `plugsy269` or `plugsy2695` in order to generate machine states that include a random plugboard configuration. The suffix of the randomization parameter value defines the rotor set to use. When the parameters `sp02390` or `y269` are specified no plugboard configuration is generated.
 
 If `--random` is specified a machine state using the default set without a plugboard is generated.
 
