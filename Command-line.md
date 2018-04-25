@@ -10,6 +10,8 @@ The second program `rotorstate` is intended to create the rotor machine state fi
 
 Below the help message is shown that is generated when `rotorstate` is called without a valid machine type or `-h` or `--help` as a first parameter.
 ```
+rotorstate version 3.6.1
+
 First parameter has to be machine type. Valid values are:
 
 Abwehr KD KL7 M3 M4 Nema Railway SG39 SIGABA Services Tirpitz Typex 
@@ -43,6 +45,7 @@ Allowed options:
                                       stdout. Only has an effect if 
                                       --output-file is not used or --stdout is 
                                       specified.
+  -v [ --version ]                    Get version information.
 
 Examples:
 
@@ -238,29 +241,32 @@ The SG39 simulator also allows state randomization that results in settings that
 ## Getting help
 Below the help message is shown that is generated when `rotorsim` is called with `-h` or `--help`
 ```
+rotorsim version 3.6.1
+
 Allowed options:
-  -h [ --help ]                     Produce help message
-  --state-progression               Write state reached after processing to 
-                                    stdout. Optional.
-  -r [ --rotor-num ] arg (=-1)      Setup step the SIGABA control rotor with 
-                                    the given number 1-5.
-  -f [ --config-file ] arg          Configuration file to read
-  -i [ --input-file ] arg           Input file to read. Optional. stdin used if
-                                    missing.
-  -p [ --positions ] arg (=xnoposx) New rotor positions. Optional. Only used 
-                                    with the encrypt or decrypt commands.
-  -o [ --output-file ] arg          Output file to produce. Optional. stdout 
-                                    used if missing.
-  -c [ --command ] arg              Command to execute. Can be used without -c 
-                                    or --command. Allowed commands: encrypt, 
-                                    decrypt, step, perm, getpos, getconfig, 
-                                    sigabasetup.
-  -s [ --save-state ] arg           Save state of machine in specified file 
-                                    after processing. Optional.
-  -g [ --grouping ] arg (=0)        Grouping to use for output. Optional. No 
-                                    grouping if missing.
-  -n [ --num-iterations ] arg (=1)  Number of iterations to execute perm or 
-                                    step commands.
+  -h [ --help ]                       Produce help message
+  --state-progression                 Write state reached after processing to 
+                                      stdout. Optional.
+  -r [ --rotor-num ] arg (=-1)        Setup step the SIGABA control rotor with 
+                                      the given number 1-5.
+  -f [ --config-file ] arg            Configuration file to read
+  -i [ --input-file ] arg             Input file to read. Optional. stdin used 
+                                      if missing.
+  -p [ --positions ] arg (=xxnoposxx) New rotor positions. Optional. Only used 
+                                      with the encrypt or decrypt commands.
+  -o [ --output-file ] arg            Output file to produce. Optional. stdout 
+                                      used if missing.
+  -c [ --command ] arg                Command to execute. Can be used without 
+                                      -c or --command. Allowed commands: 
+                                      encrypt, decrypt, step, perm, getpos, 
+                                      getconfig, sigabasetup.
+  -s [ --save-state ] arg             Save state of machine in specified file 
+                                      after processing. Optional.
+  -g [ --grouping ] arg (=0)          Grouping to use for output. Optional. No 
+                                      grouping if missing.
+  -n [ --num-iterations ] arg (=1)    Number of iterations to execute perm or 
+                                      step commands.
+  -v [ --version ]                    Get version information.
 
 Examples:
     rotorsim encrypt -f machine_config.ini -i in_file.txt -o out_file.txt -g 5 -p vjna
@@ -271,7 +277,6 @@ Examples:
     rotorsim getpos -f machine_config.ini
     rotorsim getconfig -f machine_config.ini
     rotorsim sigabasetup -f machine_config.ini -r 1 -n 4
-
 ```
 
 ## State progression

@@ -26,6 +26,8 @@ usage: keygencli.py [-h] -y YEAR [-m {1,2,3,4,5,6,7,8,9,10,11,12}] -n NET -c
                     [--load-set LOAD_SET]
                     {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY2695,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
 
+keygencli.py 3.6.1. A key sheet generator for rotor machines.
+
 positional arguments:
   {M3,Services,M3D,ServicesD,ServicesUhr,M4,Railway,Abwehr,KD,Tirpitz,Typex,TypexY269,TypexPlugsY2695,NemaWar,NemaTraining,CSP889,CSP2900,KL7,SG39}
                         Type of machine to generate a keysheet for
