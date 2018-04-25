@@ -18,8 +18,8 @@ usage: enigproc.py [-h] [-i IN_FILE] [-o OUT_FILE] -f CONFIG_FILE
                    {grundstellung,post1940,pre1940,sigaba} [-m]
                    {encrypt,decrypt}
 
-A program that allows to en- and decrypt messages using rotor machines and one
-of serveral message procedures.
+enigproc.py 3.6.1. A program that allows to en- and decrypt messages using
+rotor machines and one of serveral message procedures.
 
 positional arguments:
   {encrypt,decrypt}     Action to take. Encrypt or decrypt.
