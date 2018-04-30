@@ -40,13 +40,13 @@ Even though this should be obvious I want to stress that while the simulators im
 
 On a clean Debian, Raspbian or Ubuntu installation you have to additionally install the following packages in order to be able to build rmsk2 and the simulators.
 
-    apt-get install scons    
-    apt-get install libgtkmm-3.0-dev    
-    apt-get install libboost-dev    
-    apt-get install libboost-system-dev    
+    apt-get install scons
+    apt-get install libgtkmm-3.0-dev
+    apt-get install libboost-dev
+    apt-get install libboost-system-dev
     apt-get install libboost-program-options-dev
-    apt-get install libboost-regex-dev    
-    apt-get install doxygen    
+    apt-get install libboost-regex-dev
+    apt-get install doxygen
     apt-get install yelp (Raspbian only)
 
 # Directory layout
@@ -57,17 +57,19 @@ Rmsk2's source code is contained in a directory which is structured as follows:
        +---doc                  Directory where documentation is created and 
        |    |                   maintained
        |    +---enigma          Mallard help files for enigma simulator
-       |    +---rotorvis        Mallard help files for rotorvis       
+       |    +---keygen          Mallard help files for the keysheet generator
+       |    +---rotorvis        Mallard help files for rotorvis
        +---doxygen              Directory for documentation extracted by Doxygen
-       |    +---html            Source code documentation in HTML format as  
+       |    +---html            Source code documentation in HTML format as
        |                        extracted by Doxygen 
        +---pyrmsk2              Directory where the modules making up the Python3
-       |                        interface are created and maintained          
-       +---dist                 Directory which contains a usable binary  
+       |                        interface are created and maintained
+       +---dist                 Directory which contains a usable binary
             |                   distribution of enigma and rotorvis
             +---pyrmsk2         Modules making up the Python3 interface
             +---doc             Documentation intended for distribution 
                  +---enigma     Mallard help files for enigma simulator
+                 +---keygen     Mallard help files for the keysheet generator                 
                  +---rotorvis   Mallard help files for rotorvis       
 
 # Building and extracting documentation
