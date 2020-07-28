@@ -1,6 +1,6 @@
 # About
 
-This software aims to provide a C++ framework for implementing graphical rotor machine simulators for the Linux operating system. It was implemented using [gtkmm](http://www.gtkmm.org) and has been tested on Debian 8 and 9, Raspbian, Fedora 23, [Fedora 25](https://github.com/rmsk2/rmsk2/wiki/Running-under-Wayland) and Ubuntu 14.04 LTS. Cryptographically accurate simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program `enigma`:
+This software aims to provide a C++ framework for implementing graphical rotor machine simulators for the Linux operating system. It was implemented using [gtkmm](http://www.gtkmm.org) and has been tested on Debian 10. Cryptographically accurate simulators for several Enigma variants and other rotor machines are included. The following machines are implemented by the program `enigma`:
 
 - Enigma M4 ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_sim.png))
 - Enigma M4 with Schreibmax printer ([Screenshot](https://github.com/rmsk2/rmsk2/blob/master/doc/enigma/m4_schreibmax.png))
@@ -28,7 +28,7 @@ A [Python3 interface](https://github.com/rmsk2/rmsk2/wiki/About-the-Python3-inte
 
 Finally help files in mallard format (http://projectmallard.org/) are included with the simulators that describe how to operate them. Documentation for the command line simulators and the key sheet generator is provided through this Wiki.
 
-This software was written between 2008 and 2018 by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
+This software was written between 2008 and 2020 by Martin Grap (rmsk2@gmx.de) and is licensed under the Apache 2.0 license (http://www.apache.org/licenses/LICENSE-2.0). 
 
 Look [here](https://github.com/rmsk2/rmsk2/wiki/Why-am-I-doing-this%3F) for my motivation for developing this software.
 
