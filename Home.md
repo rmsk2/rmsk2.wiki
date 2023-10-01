@@ -80,9 +80,7 @@ Rmsk2 uses scons (http://www.scons.org/) as its build tool. After installing the
 
     scons
 
-in order to build the programs `enigma`, `rotorvis` (and others). This is equivalent to executing `make all` if GNU make would have been used as a build tool. When compiling under Debian 12 a pointer use after free is detected in a `cairomm` header file and a corresponding warning is generated. This happens outside of my code and I am not sure whether I can do anything about that.
-
-The analogue of `make clean` is
+in order to build the programs `enigma`, `rotorvis` (and others). This is equivalent to executing `make all` if GNU make would have been used as a build tool. The analogue of `make clean` is
 
     scons -c
 
@@ -124,6 +122,8 @@ Comment out the previous line to build the graphical Typex simulator without a d
     #rmsk_defines['ENIGMA_NO_PLUGBOARD'] = 'noplugboard'
     
 If the previous line is uncommented the visualization of the plugboard is removed.
+
+**Note**: When compiling under Debian 12 a pointer use after free is detected in a `cairomm` header file and a corresponding warning is generated. This happens outside of my code and I am not sure whether I can do anything about that.
 
 ## Extracting documentation from source code
 
