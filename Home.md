@@ -41,6 +41,8 @@ Even though this should be obvious I want to stress that while the simulators im
 On a clean Debian, Raspbian or Ubuntu installation you have to additionally install the following packages in order to be able to build rmsk2 and the simulators.
 
     apt-get install scons
+    apt-get install g++
+    apt-get install git
     apt-get install libgtkmm-3.0-dev
     apt-get install libboost-dev
     apt-get install libboost-system-dev
